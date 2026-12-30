@@ -346,3 +346,7 @@ summary{padding:20px 44px 20px 0;font-size:21px}summary::after{top:28px;border-c
 @media (max-height:520px) and (orientation:landscape){.hero .hx{padding:0 0 0 max(28px,env(safe-area-inset-left))!important;right:auto!important}.hero .hq{margin-top:12px}}
 /* very low screens: the words on one line, so the gold button stays in sight */
 @media (max-width:820px) and (max-height:600px) and (orientation:portrait){.hero{--pt:clamp(34vw,calc(100svh - 378px),87vw)}.hx h1,[lang=hi] .hx h1{font-size:min(14.4vw,64px)}[lang=hi] .hx h1{font-size:min(11vw,52px)}.hx h1 em{display:inline}}
+
+/* new notices */
+.nw{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.nw li{padding:16px 0 17px;border-bottom:1px solid var(--line)}.nw p{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;margin:0 0 5px;font-size:16px;line-height:1.4;color:var(--soft)}.nw p span{font-weight:600;color:var(--ink)}.nw em{font-style:normal;font-weight:600;font-size:15px;padding:1px 10px;border-radius:12px;background:#1d6b45;color:#fff}.nw a{display:inline-block;font-size:19px;line-height:1.45;max-width:74ch;overflow-wrap:anywhere}.none1{font-size:19px}
+@media (max-width:820px){.nw a{font-size:18px}}

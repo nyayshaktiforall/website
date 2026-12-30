@@ -10,6 +10,8 @@ Twice every morning, at about 6:40 and 9:55 India time, GitHub reads the public 
 
 The same job opens the official links on the pages for advocates and notes the day each one last answered (`data/links.json`). Links that need a look are listed in `.github/courts/links.md`.
 
+New notices are read from the Supreme Court, the Delhi High Court, the district courts, NALSA, DSLSA and the Bar Council of Delhi (`data/notices.json`; what was new and what was left out is in `.github/courts/notices.md`). `data/added.json` is kept by hand: Bar Council of India items, Hindi titles, and items to hold back.
+
 To read the courts at any other time, open Actions, choose "Read the court pages", and press Run workflow.
 
 Contact: Nyayshaktiforall@gmail.com
