@@ -113,4 +113,13 @@ var z;W.addEventListener('resize',function(){clearTimeout(z);z=setTimeout(hero,2
 function part(){var h=location.hash.slice(1),x=h&&/^[\w-]+$/.test(h)&&d.getElementById(h);if(!x)return;var D=x.closest('details');if(D){D.open=true;setTimeout(function(){x.scrollIntoView()},60)}}
 part();W.addEventListener('hashchange',part);if(location.hash==='#film')setTimeout(film,300);
 hero();
+/* how many times each page is opened, with GoatCounter. No cookie, nothing kept on the phone, and never what
+   someone typed or searched: only the page, the website they came from and the screen width are sent. */
+function count(){var n=navigator,h=location.hostname.replace(/^www\./,'');if(h!=='nyayshakti.org'||W.top!==W||n.globalPrivacyControl||n.doNotTrack==='1')return;
+  var p=$('#p-en-404')?'/404':location.pathname.replace(/index\.html$/,''),a=/[?&]a=([\w-]{1,60})/.exec(location.search),r='';if(/\/article\/$/.test(p)&&a)p+='?a='+a[1];
+  try{var u=new URL(d.referrer);if(u.hostname.replace(/^www\./,'')!==h)r=u.origin}catch(e){}
+  var q={p:p,t:d.title,r:r,s:screen.width,b:n.webdriver?153:0,rnd:Math.random().toString(36).slice(2,7)},i=new Image();i.referrerPolicy='no-referrer';
+  i.src='https://nyayshakti.goatcounter.com/count?'+Object.keys(q).filter(function(k){return q[k]}).map(function(k){return k+'='+encodeURIComponent(q[k])}).join('&')}
+function counted(){if(d.visibilityState==='hidden')d.addEventListener('visibilitychange',function f(){if(d.visibilityState==='hidden')return;d.removeEventListener('visibilitychange',f);count()});else count()}
+setTimeout(counted,900);   /* after old links have moved on to their own page */
 })();
