@@ -1,0 +1,435 @@
+{
+ "at": "2026-12-30T17:23:46.901Z",
+ "read": {
+  "sc": "2026-12-30",
+  "dhc": "2026-12-30",
+  "dc-central": "2026-12-30",
+  "dc-west": "2026-12-30",
+  "dc-newdelhi": "2026-12-30",
+  "dc-north": "2026-12-30",
+  "dc-northwest": "2026-12-30",
+  "dc-southwest": "2026-12-30",
+  "dc-south": "2026-12-30",
+  "dc-southeast": "2026-12-30",
+  "dc-east": "2026-12-30",
+  "dc-northeast": "2026-12-30",
+  "dc-shahdara": "2026-12-30",
+  "dslsa": "2026-12-30",
+  "nalsa": "2026-12-30",
+  "bcd": "2026-12-30"
+ },
+ "items": [
+  {
+   "id": "sc-mveh14",
+   "src": "sc",
+   "kind": "holiday",
+   "title": "Circular regarding change in Sitting List from 04.01.2027 to 06.01.2027",
+   "date": "2026-12-30",
+   "until": "2027-01-06",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026123082.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "sc-rcvmhh",
+   "src": "sc",
+   "kind": "holiday",
+   "title": "Circular regarding Standard Sitting List for Miscellaneous and Non- Miscellaneous days w.e.f. 04.01.2027",
+   "date": "2026-12-30",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026123016.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1agr4f2",
+   "src": "dc",
+   "d": [
+    "north",
+    "northwest"
+   ],
+   "kind": "judgment",
+   "title": "Order dated 19.11.2026 passed by Hon’ble Delhi High Court in MAC. APP. No.351/2023, titled “Kaushal & Ors. vs. Vikas Kumar & Ors.” and other connected matters",
+   "date": "2026-12-29",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026122958.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1bxbf0z",
+   "src": "dc",
+   "d": [
+    "north",
+    "northwest"
+   ],
+   "kind": "judgment",
+   "title": "Judgment dated 30.11.2026 passed by Hon’ble Delhi High Court in MAC. APP No.651/2026 CM Appl.68956/2026 titled as Indusind Gen Ins Co. Ltd. vs. Kajal Rai and Ors.”",
+   "date": "2026-12-29",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026122933.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1cl3kn1",
+   "src": "dc",
+   "d": [
+    "northeast"
+   ],
+   "kind": "holiday",
+   "title": "Modification of order of Winter Vacation, 2026",
+   "date": "2026-12-24",
+   "until": "2026-12-31",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2026/12/2026122438-1.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1o4exno",
+   "src": "dc",
+   "d": [
+    "newdelhi"
+   ],
+   "kind": "holiday",
+   "title": "Order regd. hearing and dispose off the bail/urgent Criminal applications as well as urgent Civil matters & applications during the ensuing Winter Vacations 2026 at PHC, NDD",
+   "date": "2026-12-24",
+   "until": "2026-12-31",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026122497.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1a4r7vg",
+   "src": "dc",
+   "d": [
+    "north",
+    "northwest"
+   ],
+   "kind": "circular",
+   "title": "Request for service of foreign judicial and extrajudicial documents through the designated Central Authority of India under the Hague Convention,1965",
+   "date": "2026-12-23",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026122350.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "sc-1i9tchj",
+   "src": "sc",
+   "kind": "holiday",
+   "title": "Regarding closure of gates from 24.12.2026 to 03.01.2027",
+   "date": "2026-12-23",
+   "until": "2027-01-03",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122316.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-18d3osd",
+   "src": "dc",
+   "d": [
+    "east",
+    "northeast"
+   ],
+   "kind": "holiday",
+   "title": "Provision of linkage of Video Conferencing in forthcoming Winter Vacation 2026",
+   "date": "2026-12-21",
+   "until": "2026-12-31",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec020afa92fc0f8a9cf051bf2961b06a/uploads/2026/12/2026122429.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1dx1zis",
+   "src": "dc",
+   "d": [
+    "east"
+   ],
+   "kind": "holiday",
+   "title": "Order to hear and dispose off urgent Civil Matters pertaining to East District, KKD Courts, Delhi during Winter Vacation,2026 wef 26-12-2026 to 31-12-2026 (excluding 27-12-2026 being Sunday)",
+   "date": "2026-12-21",
+   "until": "2026-12-31",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec020afa92fc0f8a9cf051bf2961b06a/uploads/2026/12/2026122116.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1qzbi7z",
+   "src": "dc",
+   "d": [
+    "north",
+    "northwest"
+   ],
+   "kind": "judgment",
+   "title": "Order dated 16.10.2026 passed by the Hon’ble Supreme Court of India in Spl. Leave Petition (Civil) No. 35141/2026 titled. Rajasthan Housing Board vs Ms Hariyali Rural Ventures Ltd. & Ors",
+   "date": "2026-12-19",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026121996.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-iwsw2y",
+   "src": "dc",
+   "d": [
+    "northeast"
+   ],
+   "kind": "holiday",
+   "title": "Order to hear and dispose of bail-urgent criminal matters and urgent Civil matters during winter vacation wef 26-12-2026 to 31-12-2026",
+   "date": "2026-12-19",
+   "until": "2026-12-31",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2026/12/2026121997.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-n9mxxq",
+   "src": "dc",
+   "d": [
+    "northeast"
+   ],
+   "kind": "holiday",
+   "title": "Order to hear and dispose of urgent matters pertaining to Civil Courts (Courts of DJS) as well as Delhi Rent Control Act, 1958 during winter vacation, 2026 from 26-12-2026 to 31-12-2026",
+   "date": "2026-12-19",
+   "until": "2026-12-31",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2026/12/2026121928.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dhc-1vs3e2e",
+   "src": "dhc",
+   "kind": "circular",
+   "title": "DAW 2027 - Delhi Arbitration Weekend 4th edition from 25.02.2027 to 28.02.2027",
+   "date": "2026-12-19",
+   "url": "https://delhihighcourt.nic.in/files/2026-12/announcements/hc_banner.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-13v106n",
+   "src": "dc",
+   "d": [
+    "south"
+   ],
+   "kind": "circular",
+   "title": "Circular regarding mode of payment towards License fee and Maintenance Charges in respect of alloted chambers in the Lawyers’ Chamber Block, Saket Courts",
+   "date": "2026-12-18",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/12/2026121877.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "sc-76d7tm",
+   "src": "sc",
+   "kind": "circular",
+   "title": "Circulation of letters seeking adjournment of cases – Reiteration of prescribed procedure and further direction in terms of the Order dated 30.11.2026 passed by this Hon’ble Court",
+   "date": "2026-12-18",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121857.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1az1pzy",
+   "src": "dc",
+   "d": [
+    "north",
+    "northwest"
+   ],
+   "kind": "circular",
+   "title": "Circular Regarding “Mediation for Nation 3.0”",
+   "date": "2026-12-16",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026121667.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1y0wox1",
+   "src": "dc",
+   "d": [
+    "west",
+    "north",
+    "northwest"
+   ],
+   "kind": "judgment",
+   "title": "Judgment dated 05.11.2026 passed by the Hon’ble Supreme Court of India in Civil Appeal No. 13154 of 2026 titled G. Pazhanivel Vs. S. Thilagavathy’",
+   "date": "2026-12-16",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec01a2186aa7c086b46ad4e8bf81e2a3/uploads/2026/12/2026121788.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1qe9675",
+   "src": "dc",
+   "d": [
+    "newdelhi"
+   ],
+   "kind": "holiday",
+   "title": "Order regd. look after the urgent work under the Delhi Rent Control Act, 1958 during ensuing Winter Vacation, 2026 w.e.f. 26.12.2026 to 31.12.2026 at PHC, NDD",
+   "date": "2026-12-15",
+   "until": "2026-12-31",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026121783.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-axmx83",
+   "src": "dc",
+   "d": [
+    "northwest"
+   ],
+   "kind": "judgment",
+   "title": "Reportable judgment dated 07.09.2026 passed by the Hon’ble Supreme Court of India in Criminal Appeal-No. 4250 of 2026[arising out of Spl Leave Petition(Crl.)No.3597J20191, titled”Sanoji India Ltd.Vs.CBI",
+   "date": "2026-12-10",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026121026.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dhc-7q2r57",
+   "src": "dhc",
+   "kind": "circular",
+   "title": "Amendments in the existing rules in various orders of the First Schedule of the Code of Civil Procedure, 1908 (Notification No. 119/Rules/DHC)",
+   "date": "2026-12-09",
+   "url": "https://delhihighcourt.nic.in/files/2026-12/notifications-and-practice-directions/n-119.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dhc-f42h6s",
+   "src": "dhc",
+   "kind": "circular",
+   "title": "Inviting objections with respect to amendment in Rule 22 of Order VII of Code of Civil Procedure, 1908 (Notification No. 121/Rules/DHC)",
+   "date": "2026-12-09",
+   "url": "https://delhihighcourt.nic.in/files/2026-12/notifications-and-practice-directions/notification_121_for_objections.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "bcd-yu0kri",
+   "src": "bcd",
+   "kind": "circular",
+   "title": "Discontinuance of impermissible promotional and publicity content on social media and other media platforms",
+   "date": "2026-12-08",
+   "url": "https://www.delhibarcouncil.com/assets/news_pdf/CIRCULAR_08_12_2026.jpeg",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-1fa5rmm",
+   "src": "dc",
+   "d": [
+    "northwest"
+   ],
+   "kind": "judgment",
+   "title": "Judgment dated 17-11-2026 passed by the Hon’ble Delhi High Court in CRL.M.C No. 8457/2026 & CRL. M.A. 35421/2026, CRL.M.A. 35422/2026 titled Karan Kapoor Vs State",
+   "date": "2026-11-28",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/11/2026112857.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-c4p1i7",
+   "src": "dc",
+   "d": [
+    "southeast"
+   ],
+   "kind": "circular",
+   "title": "Circular regarding Dedicated Execution Day in Civil Courts of South District, Saket Courts",
+   "date": "2026-11-23",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/11/2026112337.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dslsa-1buvpmx",
+   "src": "dslsa",
+   "kind": "circular",
+   "title": "Notice Regarding Winter Internship Program- 2026-27",
+   "date": "2026-11-15",
+   "url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/11/20261117695304801.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dslsa-hkalut",
+   "src": "dslsa",
+   "kind": "circular",
+   "title": "Notice for empanelment on Specialised Panel of DSLSA",
+   "date": "2026-11-06",
+   "url": "https://dslsa.org/06-11-2026-notice-for-empanelment-on-specialised-panel-of-dslsa/",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "sc-1dosv4p",
+   "src": "sc",
+   "kind": "circular",
+   "title": "Advisory concerning fake websites impersonating the official website of the Supreme Court of India",
+   "date": "2026-11-03",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/11/2026110338.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dhc-1jerneq",
+   "src": "dhc",
+   "kind": "circular",
+   "title": "Enhancement of attestation fees of Oath Commissioners from Rs. 20/- to Rs. 50/- (Notification No. 109/Rules/DHC)",
+   "date": "2026-10-15",
+   "url": "https://delhihighcourt.nic.in/files/2026-10/notifications-and-practice-directions/n-2.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dhc-1q8k6qb",
+   "src": "dhc",
+   "kind": "circular",
+   "title": "Adjournment in Execution Petitions/applications (Practice Directions No. 03/SCMSC/DHC/2026)",
+   "date": "2026-10-08",
+   "url": "https://delhihighcourt.nic.in/files/2026-10/notifications-and-practice-directions/11.pdf",
+   "seen": "2026-12-30T17:23:46.901Z"
+  }
+ ],
+ "judgments": [
+  {
+   "title": "National Highway Authority of India v. Sugandha Sawhney",
+   "no": "C.A. No. 16207/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=162942025&type=j&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Kamlesh Kumar v. The State of U.P.",
+   "no": "Crl.A. No. 3159/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=334652026&type=j&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Govind Uttamchandani v. State of Uttar Pradesh",
+   "no": "Crl.A. No. 5433-5435/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=194842026&type=j&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Y. Kannemma v. Y. Lakshmi Devi",
+   "no": "C.A. No. 9195/2016",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=257512016&type=j&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Committee of Management, Jami Masjid Sambhal, Ahmed Marg Kot Sambhal v. Hari Shankar Jain",
+   "no": "C.A. No. 16205/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=350402025&type=j&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Pawan Khera v. State of Uttar Pradesh",
+   "no": "Crl.A. No. 6216/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=115122025&type=j&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Hindusthan National Glass and Industries Limited v. M/S Jeel Kandla Service",
+   "no": "C.A. No. 16202/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=313012026&type=j&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Raj Singh v. State of Haryana",
+   "no": "Crl.A. No. 336/2025",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=374922024&type=j&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Maguni Charan Jena v. Kailash Chandra Sahoo (Dead) through LRs.",
+   "no": "Crl.A. No. 6219/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=174272025&type=j&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Madneshwar Rai v. State of Uttar Pradesh",
+   "no": "Crl.A. No. 6153/2026",
+   "date": "2026-12-17",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=664812025&type=j&order_date=2026-12-17&from=latest_judgements_order"
+  },
+  {
+   "title": "Dashrath v. The State of Maharashtra",
+   "no": "Crl.A. No. 361/2021",
+   "date": "2026-12-17",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=36082021&type=j&order_date=2026-12-17&from=latest_judgements_order"
+  },
+  {
+   "title": "Shyam Lal v. State of Madhya Pradesh(Now Chhattisgarh)",
+   "no": "Crl.A. No. 1416/2024",
+   "date": "2026-12-17",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=22392017&type=j&order_date=2026-12-17&from=latest_judgements_order"
+  }
+ ]
+}

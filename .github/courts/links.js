@@ -2,7 +2,7 @@
 // The website shows that day beside the link. Links that stop answering are listed in links.md for the Trust.
 const fs=require('fs'),path=require('path');
 const ROOT=process.env.SITE||process.cwd(),F=path.join(ROOT,'data/links.json'),DAY=process.env.DAY||new Date(Date.now()+330*6e4).toISOString().slice(0,10);
-const PAGES=['courts','rosters','calendar','court-fees','police','vc','drafts','services','today','reading'],OFFICIAL=new RegExp(process.env.HOSTS||'(\\.|^)(gov|nic)\\.in$');
+const PAGES=['courts','rosters','calendar','court-fees','police','vc','drafts','services','today','reading','notices'],OFFICIAL=new RegExp(process.env.HOSTS||'(\\.|^)(gov|nic)\\.in$');
 const old=(()=>{try{return JSON.parse(fs.readFileSync(F,'utf8'))}catch(e){return {}}})(),was=old.links||{},links={},pages={};
 const find=p=>{const h=fs.readFileSync(path.join(ROOT,p,'index.html'),'utf8'),m=h.slice(h.indexOf('<main'),h.indexOf('</main>'));return [...new Set([...m.matchAll(/href="(https?:\/\/[^"#]+)/g)].map(x=>x[1].replace(/&amp;/g,'&')).filter(u=>{try{return OFFICIAL.test(new URL(u).hostname)}catch(e){return false}}))]};
 const END=Date.now()+(+process.env.MINUTES||5)*6e4; // the court pages matter more: stop in good time
