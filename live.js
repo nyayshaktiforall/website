@@ -1,5 +1,6 @@
 (function(){
 var d=document,W=window,$=function(s,r){return (r||d).querySelector(s)},$$=function(s,r){return [].slice.call((r||d).querySelectorAll(s))};
+var STAR='<svg class="ic" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.06,108.79l-48.7,42,14.88,62.79a8.4,8.4,0,0,1-12.52,9.17L128,189.09,73.28,222.74a8.4,8.4,0,0,1-12.52-9.17l14.88-62.79-48.7-42A8.46,8.46,0,0,1,31.73,94L95.64,88.8l24.62-59.6a8.36,8.36,0,0,1,15.48,0l24.62,59.6L224.27,94A8.46,8.46,0,0,1,229.06,108.79Z" opacity=".22"/><path d="M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8,0,0,0-8.38,0L69.09,215.94c-.15.09-.19.12-.38,0a.37.37,0,0,1-.17-.48l14.88-62.8a8,8,0,0,0-2.56-7.91l-48.7-42c-.12-.1-.23-.19-.13-.5s.18-.27.33-.29l63.92-5.16A8,8,0,0,0,103,91.86l24.62-59.61c.08-.17.11-.25.35-.25s.27.08.35.25L153,91.86a8,8,0,0,0,6.75,4.92l63.92,5.16c.15,0,.24,0,.33.29S224,102.63,223.84,102.73Z"/></svg>';
 var API=((W.NYAY||{}).api||'').trim(),SEED=W.NYAY_SEED||{updates:[],articles:[]},DATA={updates:SEED.updates.slice(),articles:SEED.articles.slice(),courts:[],checked:{},lists:{},leave:{},rosters:{}},ready=!API;
 var MAIL='Nyayshaktiforall@gmail.com',WAN='919319275035';
 var hi=function(){return d.documentElement.lang==='hi'},T=function(a,b){return hi()?b:a},H=function(p){return (hi()?'/hi/':'/')+(p==='home'?'':p+'/')},QS=new URLSearchParams(location.search);
@@ -82,7 +83,7 @@ function headOf(n){n=n.toLowerCase();var h=function(r){return r.test(n)};
   if(h(/small causes|jscc/))return['cj',1];if(h(/senior civil|scj/))return['cj',0];if(h(/administrative civil|commercial civil|\bacj\b|\bccj\b/))return['cj',2];if(h(/rent controller|\barc\b/))return['cj',3];if(h(/civil judge/))return['cj',4];
   if(h(/special exclusive/))return['ds',8];if(h(/\(cbi\)|\(acb\)|coal/))return['ds',7];if(h(/ndps|electricity/))return['ds',6];if(h(/^motor accident|^po\b.*mact/))return['ds',3];
   if(h(/commercial/))return['ds',1];if(h(/sessions|asj/))return['ds',h(/\((ftsc|ftc|sftc|sc-)/)?5:4];return['ds',2]}
-function courtRow(r,x,pdf){var h=hi();return '<li lang="en"><div><b>'+E(r[0])+'</b><span'+(r[1]?'':' lang="'+(h?'hi':'en')+'"')+'>'+(r[1]?E(r[1]):T('Vacant or changing. See the cause list.','रिक्त या बदल रही है। वाद सूची देखें।'))+'</span>'+(fresh(r[5])?'<small class="chg"'+(h?' lang="hi"':'')+'>'+T('Changed on ','बदलाव: ')+day(r[5])+'</small>':'')+(away(x.id,r[1])?'<small class="chg"'+(h?' lang="hi"':'')+'>'+T('On leave until ','अवकाश पर, इस तारीख़ तक: ')+day(away(x.id,r[1]))+'</small>':'')+'</div><p'+(h?' lang="hi"':'')+'>'+(r[2]?(/^\d/.test(r[2])&&!/floor/.test(r[2])?T('Room ','कमरा '):'')+E(r[2]):'')+'</p>'+(r[3]?'<a class="b line" href="'+E(r[3])+'" target="_blank" rel="noopener">'+T('Join by video','वीडियो से जुड़ें')+'<i class="vh"> '+E(r[0])+', '+E(x.en)+'</i></a>':'<a class="b line" href="'+E(pdf)+'" target="_blank" rel="noopener">'+T('See the court’s list','अदालत की सूची देखें')+'</a>')+'</li>'}
+function courtRow(r,x,pdf){var h=hi();return '<li lang="en"><div><b>'+E(r[0])+'</b><span'+(r[1]?'':' lang="'+(h?'hi':'en')+'"')+'>'+(r[1]?E(r[1]):T('Vacant or changing. See the cause list.','रिक्त या बदल रही है। वाद सूची देखें।'))+'</span>'+(fresh(r[5])?'<small class="chg"'+(h?' lang="hi"':'')+'>'+T('Changed on ','बदलाव: ')+day(r[5])+'</small>':'')+(away(x.id,r[1])?'<small class="chg"'+(h?' lang="hi"':'')+'>'+T('On leave until ','अवकाश पर, इस तारीख़ तक: ')+day(away(x.id,r[1]))+'</small>':'')+'</div><p'+(h?' lang="hi"':'')+'>'+(r[2]?(/^\d/.test(r[2])&&!/floor/.test(r[2])?T('Room ','कमरा '):'')+E(r[2]):'')+'</p>'+(r[3]?'<a class="b line" href="'+E(r[3])+'" target="_blank" rel="noopener">'+T('Join by video','वीडियो से जुड़ें')+'<i class="vh"> '+E(r[0])+', '+E(x.en)+'</i></a>':'<a class="b line" href="'+E(pdf)+'" target="_blank" rel="noopener">'+T('See the court’s list','अदालत की सूची देखें')+'</a>')+'<div class="cx"'+(h?' lang="hi"':'')+'><button type="button" class="sv" data-save="'+E(x.id+'|'+r[0])+'" aria-pressed="false">'+STAR+'<span>'+T('Save','सहेजें')+'</span></button><a href="'+H('ask-court')+'?place='+encodeURIComponent(x.en+', '+r[0])+'&amp;what=link">'+T('Link not working?','लिंक नहीं खुल रहा?')+'</a></div></li>'}
 function causeBtn(x,c){return '<a class="b '+(c||'help')+'" href="'+x.cause+'" target="_blank" rel="noopener">'+T('Cause list','वाद सूची')+'<i class="vh"> '+E(hi()?x.hi:x.en)+'</i></a>'}
 function underHead(rows,k,x,pdf){var h=hi(),S=HEADS[k][2],o='';S.forEach(function(s,i){var r=rows.filter(function(r){var q=headOf(r[0]);return q[0]===k&&q[1]===i});if(r.length)o+=(S.length>1?'<h4>'+E(s[h?1:0])+'</h4>':'')+'<ul class="cr">'+r.map(function(r){return courtRow(r,x,pdf)}).join('')+'</ul>'});
   return (x.est[k]?'<p class="cl">'+T('Name in the cause list menu: ','वाद सूची के मेन्यू में नाम: ')+'<a href="'+x.cause+'" target="_blank" rel="noopener" lang="en">'+E(x.est[k])+'</a>'+(k==='jb'&&x.id==='east'?T('. Board VI is on the Shahdara cause list page.','। बोर्ड VI शाहदरा की वाद सूची में है।'):'')+'</p>':'')+o}
@@ -133,7 +134,7 @@ function courts(){
   $('[data-cn]',pg).textContent=msg;var H1=$('h1',pg);if(H1){var ht=CD&&cur?title(cur.x):T('Video links and cause lists','वीडियो लिंक और वाद सूची');if(H1.textContent!==ht)H1.textContent=ht;d.title=ht+(CD?': '+T('video links and rosters','वीडियो लिंक और रोस्टर'):'')+' | '+T('Nyayshakti','न्यायशक्ति')}where();
   var ids=DS.map(function(x){return DATA.checked[x.id]}).filter(Boolean).sort(),src=$('[data-src]',pg);
   if(src&&ids.length){var al=ids.length===DS.length,dt=day(al?ids[0]:ids[ids.length-1]);src.textContent=T('Source: the video links published by each district court, and each court’s own list of judges, which this page reads every morning. '+(al?'All':'Most')+' were read on '+dt+'.','स्रोत: हर ज़िला अदालत के प्रकाशित वीडियो लिंक और न्यायाधीशों की उसकी अपनी सूची, जिसे यह पेज रोज़ सुबह पढ़ता है। '+(al?'सभी':'अधिकतर')+' सूचियाँ '+dt+' को पढ़ी गईं।')+(Date.now()-Date.parse(ids[ids.length-1])>5*864e5?T(' The morning check has not run since then, so confirm with the court’s own list.',' उसके बाद सुबह की जाँच नहीं हुई है, इसलिए अदालत की अपनी सूची से मिला लें।'):'')}
-  el.innerHTML=o;$$('[data-live=leave]',el).forEach(leave);
+  el.innerHTML=o;$$('[data-live=leave]',el).forEach(leave);if(W.NYAY_marks)W.NYAY_marks(el);
   if(CQ||CD||CK){
     var reset=d.createElement('button');reset.type='button';reset.className='lk reset-search';
     reset.textContent=T('Clear court filters','अदालत के फ़िल्टर हटाएँ');
@@ -145,12 +146,13 @@ function paint(){
   $$('[data-live]').forEach(function(el){if(!d.contains(el))return;var k=el.dataset.live;
     if(k==='updates'){el.innerHTML=updates();post(el)}else if(k==='home')el.innerHTML=homeUp();else if(k==='articles')el.innerHTML=arts();else if(k==='courts')courts();else if(k==='gallery')el.innerHTML=photos();else if(k==='forms')el.innerHTML=moreForms();
     else if(k==='article'){article(el,QS.get('a')||'')}
-    else if(k==='read')el.textContent=DAY.at?T('Last read on ','पिछली बार पढ़ा गया: ')+day(new Date(Date.parse(DAY.at)+198e5).toISOString())+T('.','।'):'';else if(k==='leave')leave(el);else if(k==='rosters')rost(el)});
+    else if(k==='read')el.textContent=!DAY.at?el.textContent:T('Checked on ','जाँचा गया: ')+day(new Date(Date.parse(DAY.at)+198e5).toISOString())+T('.','।');else if(k==='leave')leave(el);else if(k==='rosters')rost(el)});if(W.NYAY_desk)W.NYAY_desk();
 }
-W.NYAY_paint=paint;
+W.NYAY_paint=paint;W.NYAY_X={data:function(){return DATA},T:T,E:E,H:H,url:url,day:day,courtRow:courtRow,causeBtn:causeBtn,tiles:tiles,leave:leave,rost:rost};
 var NET={},DAY={};
 function join(){DATA.courts=(DAY.courts||[]).concat(NET.courts||[]);['checked','lists','leave','rosters'].forEach(function(k){DATA[k]=DAY[k]||NET[k]||{}})}
-function daily(){if(!$('[data-live=courts],[data-live=leave],[data-live=rosters]'))return;fetch('/data/courts.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.checked){DAY=j;join();paint()}}).catch(function(){})}
+function daily(){if(!$('[data-live=courts],[data-live=leave],[data-live=rosters],[data-saved],[data-hits],[data-live=read]'))return;fetch('/data/courts.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.checked){DAY=j;join();paint()}}).catch(function(){})}
+var ckd=$('[data-chk]');if(ckd)fetch('/data/links.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){var p=j&&j.pages&&j.pages[ckd.dataset.chk];if(p&&p.date>ckd.dataset.since)ckd.textContent=T('Checked on ','जाँचा गया: ')+day(p.date)+T('.','।')}).catch(function(){});
 function load(){daily();if(!API)return;fetch(API+'?what=site').then(function(r){return r.json()}).then(function(j){ready=true;if(j&&j.updates){var s={};j.updates.forEach(function(u){s[u.id]=1});DATA.updates=j.updates.concat(SEED.updates.filter(function(u){return !s[u.id]}));DATA.articles=j.articles||[];DATA.forms=j.forms||[];NET=j;join()}paint()}).catch(function(){ready=true;paint()})}
 /* With config.js filled in, a form goes straight to the Trust. Without it, or if sending fails, it becomes a ready message. */
 function values(f){
@@ -263,7 +265,7 @@ d.addEventListener('change',function(e){
 });
 d.addEventListener('click',function(e){
  if(e.target.closest('[data-clear]')){
-  var f=$('form',e.target.closest('.pgx'));clearRequest(f);f.scrollIntoView({block:'start'});
+  var k=e.target.closest('.ok'),f=k?k.previousElementSibling:e.target.closest('form');clearRequest(f);f.scrollIntoView({block:'start'});
  }
  var ps=e.target.closest('[data-post]');if(ps){W.NYAY_share($('h3',ps.closest('.up')).textContent,new URL(H('updates')+'?post='+ps.dataset.post,$('link[rel=canonical]').href).href);return}
  if(e.target.closest('[data-exit]'))$$('.fm').forEach(clearRequest);

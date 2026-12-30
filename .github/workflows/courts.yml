@@ -6,7 +6,7 @@ on:
     - cron: '25 4 * * *'
   workflow_dispatch:
   push:
-    paths: ['.github/courts/run.js', '.github/courts/logic.js', '.github/courts/pdf.py', '.github/workflows/courts.yml']
+    paths: ['.github/courts/run.js', '.github/courts/logic.js', '.github/courts/pdf.py', '.github/courts/links.js', '.github/workflows/courts.yml']
 permissions:
   contents: write
   pages: write
@@ -20,11 +20,16 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install --quiet pdfplumber==0.11.4 || true
       - run: node .github/courts/run.js
+      - name: Open every official link once a day
+        run: node .github/courts/links.js
+        continue-on-error: true
+        timeout-minutes: 7
       - name: Save
         run: |
           git config user.name "Nyayshakti website"
           git config user.email "Nyayshaktiforall@gmail.com"
           git add data .github/courts/state.json .github/courts/report.md
+          git add .github/courts/links.md || true
           git diff --cached --quiet && exit 0
           git commit -qm "Court pages read on $(TZ=Asia/Kolkata date +%F)"
           git push || (git pull --rebase -q && git push)

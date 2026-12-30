@@ -5,7 +5,7 @@ var MO=[["January", "जनवरी"], ["February", "फ़रवरी"], ["Ma
 var w=$('.calw');if(w&&window.NYAY_CAL){
  var C=NYAY_CAL,cur={district:'d',high:'h',supreme:'s'}[Q.get('court')]||'d',inp=$('[data-caldate]'),out=$('[data-calans]'),NM={d:'district',h:'high',s:'supreme'};
  var ans=function(){var v=inp.value,m=/^2027-(\d\d)-(\d\d)$/.exec(v);if(!m){out.textContent=v?T('This calendar covers 2027 only.','यह कैलेंडर केवल 2027 का है।'):'';out.className='ans';return}
-  var x=new Date(2027,m[1]-1,+m[2]),wd=x.getDay(),k=m[1]+m[2],n=C.days[cur][k],sec=wd===6&&+m[2]>=8&&+m[2]<=14,nm=n&&C.names[n][h?1:0],s='',o=0,vac=n==='sv'||n==='wv',part=cur==='s'&&k>='0531'&&k<='0711';
+  var x=new Date(2027,m[1]-1,+m[2]),wd=x.getDay(),k=m[1]+m[2],n=C.days[cur][k],sec=wd===6&&+m[2]>=8&&+m[2]<=14,nm=n&&C.names[n][h?1:0],s='',o=0,vac=(n==='sv'||n==='wv')&&wd!==0&&!(sec&&cur!=='s'),part=cur==='s'&&k>='0531'&&k<='0711';
   if(vac&&cur==='d')s=n==='sv'?(k<='0623'?T('Closed for the summer vacation. The magistrates’ courts are closed too.','गर्मी की छुट्टियों के कारण बंद। मजिस्ट्रेट अदालतें भी बंद हैं।'):T('Closed for the summer vacation, except the courts of Judicial Magistrates First Class.','गर्मी की छुट्टियों के कारण बंद, प्रथम श्रेणी न्यायिक मजिस्ट्रेट की अदालतों को छोड़कर।')):T('Closed for the winter vacation. The vacation order does not cover the courts of Judicial Magistrates First Class.','शीतकालीन अवकाश के कारण बंद। यह आदेश प्रथम श्रेणी न्यायिक मजिस्ट्रेट की अदालतों पर लागू नहीं है।');
   else if(vac)s=nm+T('. Only vacation benches sit, for urgent matters.','। केवल अवकाश पीठें तत्काल मामलों के लिए बैठती हैं।');
   else if(n)s=T('Closed: ','बंद: ')+nm+(h?'।':'.');

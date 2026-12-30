@@ -8,6 +8,8 @@ Where rights change lives.
 
 Twice every morning, at about 6:40 and 9:55 India time, GitHub reads the public pages of the 12 Delhi district courts and refreshes `data/courts.json`: changes of judge and room, new lists of video links, judges on leave (names and dates only) and the newest rosters. The last report is in `.github/courts/report.md`.
 
+The same job opens the official links on the pages for advocates and notes the day each one last answered (`data/links.json`). Links that need a look are listed in `.github/courts/links.md`.
+
 To read the courts at any other time, open Actions, choose "Read the court pages", and press Run workflow.
 
 Contact: Nyayshaktiforall@gmail.com
