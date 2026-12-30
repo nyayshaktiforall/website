@@ -1,0 +1,35 @@
+name: Read the court pages
+# 6:40 and 9:55 in the morning, India time
+on:
+  schedule:
+    - cron: '10 1 * * *'
+    - cron: '25 4 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/courts/run.js', '.github/courts/logic.js', '.github/courts/pdf.py', '.github/workflows/courts.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: courts-${{ github.ref }}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pdfplumber==0.11.4 || true
+      - run: node .github/courts/run.js
+      - name: Save
+        run: |
+          git config user.name "Nyayshakti website"
+          git config user.email "Nyayshaktiforall@gmail.com"
+          git add data .github/courts/state.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Court pages read on $(TZ=Asia/Kolkata date +%F)"
+          git push || (git pull --rebase -q && git push)
+      - name: Show it on the website
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true
