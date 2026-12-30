@@ -4,4 +4,10 @@ The files of https://nyayshakti.org, the website of Nyayshakti Charitable Trust,
 
 Where rights change lives.
 
+## What updates by itself
+
+Twice every morning, at about 6:40 and 9:55 India time, GitHub reads the public pages of the 12 Delhi district courts and refreshes `data/courts.json`: changes of judge and room, new lists of video links, judges on leave (names and dates only) and the newest rosters. The last report is in `.github/courts/report.md`.
+
+To read the courts at any other time, open Actions, choose "Read the court pages", and press Run workflow.
+
 Contact: Nyayshaktiforall@gmail.com

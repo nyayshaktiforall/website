@@ -145,7 +145,7 @@ function paint(){
   $$('[data-live]').forEach(function(el){if(!d.contains(el))return;var k=el.dataset.live;
     if(k==='updates'){el.innerHTML=updates();post(el)}else if(k==='home')el.innerHTML=homeUp();else if(k==='articles')el.innerHTML=arts();else if(k==='courts')courts();else if(k==='gallery')el.innerHTML=photos();else if(k==='forms')el.innerHTML=moreForms();
     else if(k==='article'){article(el,QS.get('a')||'')}
-    else if(k==='leave')leave(el);else if(k==='rosters')rost(el)});
+    else if(k==='read')el.textContent=DAY.at?T('Last read on ','पिछली बार पढ़ा गया: ')+day(new Date(Date.parse(DAY.at)+198e5).toISOString())+T('.','।'):'';else if(k==='leave')leave(el);else if(k==='rosters')rost(el)});
 }
 W.NYAY_paint=paint;
 var NET={},DAY={};
