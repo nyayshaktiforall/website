@@ -1,11 +1,11 @@
-# Official links, 2026-12-30
+# Official links, 2026-12-31
 
-280 links. 247 opened today.
+280 links. 229 opened today.
 
 ## Page not found (0)
 
 
-## Could not be checked from here, open these by hand (33)
+## Could not be checked from here, open these by hand (32)
 - https://physical-hearing.sci.gov.in/
 - https://bombayhighcourt.gov.in/
 - https://www.calcuttahighcourt.gov.in/
@@ -25,7 +25,6 @@
 - https://phhc.gov.in/
 - https://hcs.gov.in/
 - https://tshc.gov.in/
-- https://ecourts.gov.in/ecourts2.0/?p=dist_court/bihar
 - https://ecourts.gov.in/ecourts2.0/?p=dist_court/haryana
 - https://efiling.ecourts.gov.in/
 - https://delhipolice.gov.in/RTImanualFiles/71346_Manual%201.pdf

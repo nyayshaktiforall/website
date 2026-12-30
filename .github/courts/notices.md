@@ -1,4 +1,4 @@
-# Notices read on 2026-12-30
+# Notices read on 2026-12-31
 
 - sc: 7
 - dhc: 5
@@ -20,10 +20,9 @@
 ## New this time (0)
 
 
-## Left out (271)
+## Left out (270)
 - staff | sc | Notice dated 19.11.2026 regarding destruction of records
 - over | sc | Downtime of Network and Internet Services during 08.11.2026 to 12.11.2026
-- over | sc | Downtime Notice for e-Services provided by the Registry on 01.11.2026
 - staff | dhc | Amendment to the ’Delhi District Courts Establishment (Appointment and Conditions of Service) Rules, 2012’ in 
 - staff | dhc | Information for PwBD Candidates Shortlisted for Stage-III : English Typing Test of Junior Judicial Assistant/R
 - staff | dhc | Result of Stage-I: English Typing Test of Senior Personal Assistant (Open) Examination – 2026
