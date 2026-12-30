@@ -1,11 +1,11 @@
 # Official links, 2026-12-30
 
-274 links. 232 opened today.
+280 links. 245 opened today.
 
-## Page not found (1)
-- https://ncdrc.nic.in/images/cc.htm (since 2026-12-30)
+## Page not found (0)
 
-## Could not be checked from here, open these by hand (41)
+
+## Could not be checked from here, open these by hand (35)
 - https://physical-hearing.sci.gov.in/
 - https://bombayhighcourt.gov.in/
 - https://www.calcuttahighcourt.gov.in/
@@ -26,15 +26,9 @@
 - https://hcs.gov.in/
 - https://tshc.gov.in/
 - https://ecourts.gov.in/ecourts2.0/?p=dist_court/bihar
-- https://ecourts.gov.in/ecourts2.0/?p=dist_court/dadra
-- https://ecourts.gov.in/ecourts2.0/?p=dist_court/damandiu
 - https://ecourts.gov.in/ecourts2.0/?p=dist_court/haryana
 - https://ecourts.gov.in/ecourts2.0/?p=dist_court/jharkhand
-- https://ecourts.gov.in/ecourts2.0/?p=dist_court/kerala
 - https://ecourts.gov.in/ecourts2.0/?p=dist_court/punjab
-- https://ecourts.gov.in/ecourts2.0/?p=dist_court/rajasthan
-- https://ecourts.gov.in/ecourts2.0/?p=dist_court/telangana
-- https://ecourts.gov.in/ecourts2.0/?p=dist_court/wb
 - https://efiling.ecourts.gov.in/
 - https://delhipolice.gov.in/RTImanualFiles/71346_Manual%201.pdf
 - https://delhipolice.gov.in/
