@@ -30,4 +30,17 @@ var f=$('[data-fee]');if(f){
   var u=location.pathname+(f.value.trim()&&m?'?value='+encodeURIComponent(m[0].trim()):'');if(!first)try{history.replaceState(null,'',u)}catch(e){}var c=$('link[rel=canonical]');c.href=new URL(u,c.href).href};
  if(Q.get('value'))f.value=Q.get('value').slice(0,30);f.addEventListener('input',function(){go()});go(1);
 }
+/* police stations */
+var P=$('[data-ps]');if(P){
+ var D=$$('.pd'),out=$('[data-psn]'),nk=function(x){return x.toLowerCase().normalize('NFD').replace(/\u093c/g,'').replace(/thana|police station|\bps\b|थाना/g,' ').replace(/[^a-z0-9\u0900-\u097f]+/g,' ').trim()},L=$$('.ps li').map(function(e){return {e:e,k:nk(e.dataset.n),q:nk(e.dataset.n).replace(/ /g,'')}}),first=1;
+ var go=function(){var q=nk(P.value),w=q.split(' '),j=q.replace(/ /g,''),n=0;
+  L.forEach(function(x){var on=!q||x.q.indexOf(j)>=0||w.every(function(v){return x.k.indexOf(v)>=0});x.on=on;x.e.hidden=!on;if(on)n++});
+  $$('.sd').forEach(function(s){s.hidden=!$('li:not([hidden])',s)});
+  D.forEach(function(d){var m=$$('li:not([hidden])',d).length;d.hidden=!m;if(q)d.open=m>0;else if(!first)d.open=false;d.classList.toggle('hit',!!q)});
+  out.textContent=!q?'':n?(n===1?T('1 police station','1 थाना'):T(n+' police stations',n+' थाने')):T('No police station by that name. Try the area, or fewer letters.','इस नाम का कोई थाना नहीं मिला। इलाक़े का नाम या कम अक्षर लिखें।');
+  var u=location.pathname+(q?'?q='+encodeURIComponent(P.value.trim()):'');if(!first)try{history.replaceState(null,'',u)}catch(e){}var c=$('link[rel=canonical]');c.href=new URL(u,c.href).href;$$('.lang').forEach(function(a){a.href=(h?'/police/':'/hi/police/')+(q?'?q='+encodeURIComponent(P.value.trim()):'')});first=0};
+ if(Q.get('q')){P.value=Q.get('q').slice(0,60);go();setTimeout(function(){var s=$('#stations');if(s&&!location.hash)s.scrollIntoView()},80)}else first=0;
+ P.addEventListener('input',go);
+ D.forEach(function(d){d.addEventListener('toggle',function(){if(P.value.trim())return;var c=$('link[rel=canonical]'),o=d.open?d.id:'';if(!d.open&&location.hash!=='#'+d.id)return;try{history.replaceState(null,'',location.pathname+(o?'#'+o:''))}catch(e){}c.href=new URL(location.pathname+(o?'#'+o:''),c.href).href})});
+}
 })();
