@@ -114,7 +114,8 @@ function part(){var h=location.hash.slice(1),x=h&&/^[\w-]+$/.test(h)&&d.getEleme
 part();W.addEventListener('hashchange',part);if(location.hash==='#film')setTimeout(film,300);
 hero();
 /* how many times each page is opened, with GoatCounter. No cookie, nothing kept on the phone, and never what
-   someone typed or searched: only the page, the website they came from and the screen width are sent. */
+   someone typed in a form: only the page, the website they came from and the screen width are sent.
+   search.js counts topic words from our own fixed list in the same way. */
 function count(){var n=navigator,h=location.hostname.replace(/^www\./,'');if(h!=='nyayshakti.org'||W.top!==W||n.globalPrivacyControl||n.doNotTrack==='1')return;
   var p=$('#p-en-404')?'/404':location.pathname.replace(/index\.html$/,''),a=/[?&]a=([\w-]{1,60})/.exec(location.search),r='';if(/\/article\/$/.test(p)&&a)p+='?a='+a[1];
   try{var u=new URL(d.referrer);if(u.hostname.replace(/^www\./,'')!==h)r=u.origin}catch(e){}

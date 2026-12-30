@@ -30,3 +30,5 @@ fs.mkdirSync(ROOT+'/data',{recursive:true});fs.writeFileSync(OUT,JSON.stringify(
 const sum=o=>Object.keys(o).map(k=>k+' '+o[k].length).join(', ');
 notes.unshift('# Courts read on '+g.today_()+'\n\n'+pages+' pages read, '+bad+' not read.\n\nCorrections shown: '+out.courts.length+'\n\nOn leave: '+(sum(out.leave)||'none')+'\n\nRosters: '+(sum(out.rosters)||'none'));
 fs.writeFileSync(HERE+'/report.md',notes.join('\n\n')+'\n');console.log(notes.join('\n\n'));if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,notes.join('\n\n')+'\n');
+/* the list for the Search button on every page. If it fails, yesterday's list stays */
+try{require('./search.js')}catch(e){console.log('Search list not made: '+e.message)}
