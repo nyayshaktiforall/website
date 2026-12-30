@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://nyayshakti.org/sitemap.xml

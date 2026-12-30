@@ -1,0 +1,294 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nyayshakti//Court calendar 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Delhi district courts
+BEGIN:VEVENT
+UID:d-20270101-ny@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Delhi district courts: New Year’s Day
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270115-gg@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Delhi district courts: Guru Gobind Singh’s Birthday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270126-rd@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Delhi district courts: Republic Day
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270306-sh@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Delhi district courts: Maha Shivaratri
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270310-ef@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Delhi district courts: Id-ul-Fitr
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270323-ho@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Delhi district courts: Holi
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270324-lo@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Delhi district courts: Local holiday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270326-gf@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Delhi district courts: Good Friday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270415-rn@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Delhi district courts: Ram Navami
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270416-lo@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Delhi district courts: Local holiday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270417-lo@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Delhi district courts: Local holiday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270419-mj@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Delhi district courts: Mahavir Jayanti
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270517-ba@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Delhi district courts: Id-ul-Zuha (Bakrid)
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270520-bp@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Delhi district courts: Buddha Purnima
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270614-sv@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270630
+SUMMARY:Delhi district courts: Summer vacation
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270815-iday@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Delhi district courts: Independence Day and Milad-un-Nabi
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270816-lo@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Delhi district courts: Local holiday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270817-rb@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Delhi district courts: Raksha Bandhan
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20270825-ja@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Delhi district courts: Janmashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271002-ga@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Delhi district courts: Mahatma Gandhi’s Birthday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271006-lo@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Delhi district courts: Local holiday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271007-ma@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Delhi district courts: Mahashtami
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271008-mn@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Delhi district courts: Mahanavami
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271009-du@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Delhi district courts: Dussehra
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271015-va@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Delhi district courts: Maharishi Valmiki’s Birthday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271028-lo@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Delhi district courts: Local holiday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271029-di@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Delhi district courts: Diwali
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271030-go@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Delhi district courts: Govardhan Puja
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271031-bd@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Delhi district courts: Bhai Dooj
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271114-gu@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Delhi district courts: Guru Nanak’s Birthday
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271225-ch@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Delhi district courts: Christmas Day
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+BEGIN:VEVENT
+UID:d-20271227-wv@nyayshakti.org
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20280101
+SUMMARY:Delhi district courts: Winter vacation
+TRANSP:TRANSPARENT
+DESCRIPTION:From the official calendar. Confirm with the court near the date.
+END:VEVENT
+END:VCALENDAR
