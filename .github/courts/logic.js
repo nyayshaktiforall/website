@@ -177,7 +177,7 @@ function readRosters_(id) {
     any = pagesOf_(site_(id) + p[0], p[1], function (h) {
       cells_(h).forEach(function (c) {
         var row = c.join(' '), l = /href=["'](https:\/\/cdnbbsr\.s3waas\.gov\.in\/[^"'\s<>]+\.pdf)["']/i.exec(row); if (!l || seen[l[1]]) return;
-        var title = latin_(text_(c[0])).replace(/^title\s*:\s*/i, '').replace(/\s*\(?\s*PDF[\s\-]*[\d.]+\s*[KM]B\s*\)?/gi, '').replace(/\s*-?\s*opens in a new window/gi, '').replace(/\s+/g, ' ').replace(/[\s.,]+$/, '').trim();
+        var title = latin_(text_(c[0])).replace(/^title\s*:\s*/i, '').replace(/\s*\(?\s*PDF[\s\-]*[\d.]+\s*[KM]B\s*\)?/gi, '').replace(/\s*-?\s*opens in a new window/gi, '').replace(/\s+/g, ' ').replace(/\s*\(\s*PDF\s*$/i, '').replace(/[\s.,]+$/, '').trim();
         if (/^\d+$/.test(title) && c[1]) title = latin_(text_(c[1])).replace(/\s*\(?\s*PDF[\s\-]*[\d.]+\s*[KM]B\s*\)?/gi, '').replace(/\s*-?\s*opens in a new window/gi, '').trim();
         var d = day_(text_(c.slice(1).join(' '))); if (!d) { var m = /\/uploads\/\d{4}\/\d\d\/(\d{4})(\d\d)(\d\d)/.exec(l[1]); d = m ? m[1] + '-' + m[2] + '-' + m[3] : ''; }
         var bail = BAIL.test(title), end = lastMonth_(title, d); if (!title || !d || d < (bail ? fb : f) || d > t || !ROSTER.test(title) || NOT.test(title) || (!bail && end && end < t.slice(0, 7))) return;
