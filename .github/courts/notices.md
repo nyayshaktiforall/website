@@ -7,20 +7,23 @@
 - dc-newdelhi: 2
 - dc-north: 6
 - dc-northwest: 8
-- dc-southwest: 0
+- could not read https://southwestdelhi.dcourts.gov.in/document-category/circular-notices/
+- dc-southwest: 0 (0 of 1 pages read)
 - dc-south: 1
 - dc-southeast: 1
 - dc-east: 2
 - dc-northeast: 4
-- dc-shahdara: 0
-- dslsa: 2
+- could not read https://shahdara.dcourts.gov.in/document-category/circular-notices/
+- dc-shahdara: 0 (0 of 1 pages read)
+- could not read https://dslsa.org/
+- dslsa: 1 (2 of 3 pages read)
 - nalsa: 0
 - bcd: 1
 
 ## New this time (0)
 
 
-## Left out (270)
+## Left out (200)
 - staff | sc | Notice dated 19.11.2026 regarding destruction of records
 - over | sc | Downtime of Network and Internet Services during 08.11.2026 to 12.11.2026
 - staff | dhc | Amendment to the ’Delhi District Courts Establishment (Appointment and Conditions of Service) Rules, 2012’ in 
@@ -109,26 +112,6 @@
 - staff | dc-northwest | Interview schedule for the post of Law Researcher in District Judge Commercial Courts
 - staff | dc-northwest | Interaction with candidates for appointment of Court Auctioneers
 - staff | dc-northwest | Invitation of Option Form for online Law Database/Law software /E-Journals and Hardbound Sets of All India Rep
-- roster | dc-southwest | Duty Roster of DHJS Officers to look after urgent Criminal and Civil Matters during Winter Vacation 2026
-- roster | dc-southwest | Duty Roster of DJS Officers to look after Urgent DRC Act Cases during Winter Vacation 2026
-- staff | dc-southwest | Order regarding Ld. ACJM to be the Leave Forwarding Authority of Ld. JMFCs at Dwarka District Courts
-- roster | dc-southwest | Duty Roster (Regular & Traffic) for the Month of January 2027
-- roster | dc-southwest | Evening Court Roster for the Month of January 2027
-- roster | dc-southwest | Duty Roster for Weekend Traffic Courts for the Month of January 2027
-- staff | dc-southwest | Order regarding appointment of Nodal Officer for coordination and monitoring of activities related to the augm
-- staff | dc-southwest | Appointment/promotion of Delhi Higher Judicial Service-regarding
-- staff | dc-southwest | Order regarding cases pertaining to the Police Stations for weeding out by Record Room (Criminal), North East 
-- over | dc-southwest | Notification regarding declaration of Holiday on 14th December, 2026 on account of Martyrdom Day (Shaheedi Diw
-- staff | dc-southwest | Corrigendum for order dated 11.12.2026 regarding Constitution of Committees
-- staff | dc-southwest | Order regarding Constitution of Committees at South-West District, Dwarka Courts
-- person | dc-southwest | Order regarding judicial work of the court of Ms. Disha Langan, Ld. JMFC-06 shall be looked after by Ms. Samri
-- staff | dc-southwest | Appointment/promotion of Delhi Higher Judicial Service
-- staff | dc-southwest | Corrigendum in office notice no. 47034-47068/Genl./LR/DWK/2026, dated 09.12.2026
-- staff | dc-southwest | Declaration of result for engagement of 04(Four) position of Law Researcher on purely short-term contractual b
-- other | dc-southwest | Order of Officer In-Charges of Branches at South-West District, Dwarka Courts
-- staff | dc-southwest | Order regarding reconstitution of Committee for Engagement of Law Researchers for District Judges (Commercial 
-- roster | dc-southwest | Modification of Evening Court Roster for the Month of December 2026
-- staff | dc-southwest | Invitation of Option Form for online Law Database/law software/E-Journals and Hardbound Sets of AIR and DLT La
 - staff | dc-south | Detention Order of DHJS Officers of South District during Winter Vacations, 2026
 - staff | dc-south | Advertisement regarding Selection process for recruitment to the cadre of District Judge (Entry Level) of the 
 - roster | dc-south | Order regarding Evening court roster for January 2027
@@ -236,54 +219,5 @@
 - staff | dc-northeast | Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - roster | dc-northeast | Duty Roster for the month of January 2027
 - roster | dc-northeast | Evening Court Roster for the month of January-2027
-- staff | dc-shahdara | Annexure-O- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-N- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-M- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-L- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-K- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-J- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-I- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-H- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-G- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-F- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-E- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-D- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-C- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-B- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-A- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
-- staff | dc-shahdara | Annexure-K- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
-- staff | dc-shahdara | Annexure-J- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
-- staff | dc-shahdara | Annexure-I- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
-- staff | dc-shahdara | Annexure-H- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
 - over | dslsa | Notification regarding National Lok Adalat to be held on 12.12.2026
-- staff | dslsa | Corrigendum:- Correction in the Final Result of Empanelment of Advocates for South-West DLSA
-- staff | dslsa | Last and final opportunity for verification of documents for the post Clerk-cum-Research Assistant (On Short-T
-- staff | dslsa | Extension of term of empanelment of 112 Legal Services Advocates on various panels of South-West, DLSA
-- staff | dslsa | Extension of term of empanelment of 19 Legal Services Advocates on various panels of South-East, DLSA
-- staff | dslsa | Extension of term of empanelment of 38 Legal Services Advocates on various panels of North-East DLSA
-- staff | dslsa | Extension of term of empanelment of 7 Legal Services Advocates on Civil Panel of Central DLSA
-- staff | dslsa | Extension of term of empanelment of 4 Legal Services Advocates on Labour Panel of Central-II, DLSA, RADC
-- staff | dslsa | Final result for empanelment of Legal Services Advocates (LSAs) on Regular Panel of South-west DLSA
-- staff | dslsa | Office order regarding appointed on Counsellor Panel from waiting list
-- staff | dslsa | Office order regarding reconstitution of the All India Legal Aid Cell on Child Rights (AILACCR) Panel
-- staff | dslsa | Appointment of Senior Advocate to the Reconstituted All India Legal Aid Cell on Child Rights (AILACCR) Panel o
-- other | dslsa | List of Incomplete or Incorrect Applications for Removal of Discrepancies
-- staff | dslsa | List of Rejected Candidates due to Less Experience, Applied on more than One Panel and Multiple Applications
-- staff | dslsa | List of Eligible Candidates for Document Verification of Specialised Panel of Dslsa
-- staff | dslsa | Schedule for Verification of Documents for the Post of LCCRA
-- staff | dslsa | Public Notice & List of Accepted and Rejected Applications for the Post of LCCRA
-- staff | dslsa | Public Notice for the post of Translator (Hindi to English and vice versa) on contractual basis
-- staff | dslsa | Extension of empanelment term of 108 Legal Services Advocates on various panels of East DLSA
-- staff | dslsa | Extension order of Counsellor 01.12.2026 till 28.02.2027
-- staff | dslsa | Extension of term of empanelment of CWC LSAs
-- staff | dslsa | Corrigendum in respect of LADCS of West DLSA
-- staff | dslsa | Extension of empanelment term of 79 Panel of Legal Services Advocates North DLSA
-- staff | dslsa | Click here to Apply for the post of Law Clerk-cum-Research Assistant (LCCRA) in the DSLSA, purely on short-ter
-- staff | dslsa | Extension of empanelment term of 45 Panel of Legal Services Advocates South DLSA
-- staff | dslsa | Extension of empanelment term of 113 Legal Services Advocates on various panels of South-West DLSA
-- staff | dslsa | Final Result for empanelment of Legal Services Advocates (LSAs) on Regular Panel of North-East DLSA
-- person | dslsa | Corrigendum regarding tenure extension of Sh. Rajeev Mittal, Chief LADC, West DLSA
-- person | dslsa | Corrigendum regarding tenure extension of Ms. Shivani Gupta, Assistant LADC, South DLSA
-- person | dslsa | Corrigendum regarding tenure extension of Sh. Ram Krishan Gupta, Deputy LADC, South DLSA
 - over | nalsa | Disposal of National Lok Adalat held on 12.09.2026
