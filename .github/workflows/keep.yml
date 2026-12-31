@@ -1,0 +1,18 @@
+name: Keep what is finalised
+# after every change, checks that no approved page, line, picture, film or decision is lost
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['data/**', 'sitemap.xml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: node .github/keep/keep.js

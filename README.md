@@ -4,6 +4,14 @@ The files of https://nyayshakti.org, the website of Nyayshakti Charitable Trust,
 
 Where rights change lives.
 
+## What is finalised stays
+
+A new update may add or correct. It may never take away a page, a line, a picture, a film or a decision that was approved earlier.
+
+Before every change goes live, run `node .github/keep/keep.js`. It compares the website with the last approved version and with the list of decisions in `.github/keep/finalised.json`. If it says STOP, do not publish. A line may go only when Adv. Anuj Kumar Dhaka has said yes to it, and then it is written in `.github/keep/allowed.json` with the date. When he approves a new version, run `node .github/keep/keep.js --approve` and commit `approved.txt`.
+
+GitHub runs the same check after every change and marks it with a red cross if something finalised is missing.
+
 ## What updates by itself
 
 Twice every morning, at about 6:40 and 9:55 India time, GitHub reads the public pages of the 12 Delhi district courts and refreshes `data/courts.json`: changes of judge and room, new lists of video links, judges on leave (names and dates only) and the newest rosters. The last report is in `.github/courts/report.md`.
