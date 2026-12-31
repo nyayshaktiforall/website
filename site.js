@@ -14,7 +14,7 @@ function open(){menu.hidden=false;menu.scrollTop=0;mb.setAttribute('aria-expande
 
 /* the opening: logo, tagline, then three doors. Once in each visit; Skip and urgent help are there from the start */
 var gate=$('.gate'),ask=!!gate&&R.classList.contains('ask');
-function inside(){try{sessionStorage.setItem('nyin','1')}catch(e){}}
+function inside(){var f=R.dataset.seen;try{if(f||!sessionStorage.getItem('nyin'))sessionStorage.setItem('nyin',f||'1')}catch(e){}}
 function enter(){if(!ask)return;ask=false;gate.classList.add('bye');held=false;hero();R.classList.add('open');setTimeout(function(){R.classList.remove('ask','open');gate.classList.remove('bye');var g=$('h1');if(g)g.focus({preventScroll:true})},still?0:750)}
 if(ask){if(W===W.top)gate.focus({preventScroll:true})}else inside();
 
