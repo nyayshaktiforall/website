@@ -19,12 +19,16 @@ const Q=[
  {q:['इनमें से कौन-सा हमारा मौलिक कर्तव्य है?','Which of these is one of our Fundamental Duties?'],o:[['जंगल, नदियों और जीवों की रक्षा करना','To protect forests, rivers and wildlife'],['हर चुनाव में वोट डालना','To vote in every election'],['सरकारी नौकरी करना','To take a government job']],e:['अधिकारों के साथ कर्तव्य भी हैं। वोट डालना 18 साल की उम्र से हमारा अधिकार है, पर वह इस सूची में नहीं है।','Rights come with duties. Voting is our right from the age of 18, but it is not in this list.'],a:['अनुच्छेद 51A(g)','Article 51A(g)']}];
 const ORD=[[0,1,2],[1,0,2],[2,0,1],[1,2,0],[0,2,1],[2,1,0],[1,0,2],[2,0,1],[1,2,0],[0,1,2]];
 const $=i=>document.getElementById('qz-'+i),t=(k,n)=>T[k][l].replace('{n}',n),page=document.querySelector('main');let i=-1,R=[],file=null;const logo=new Image();logo.src='/i/seal.png';
+// The place in the quiz goes with the language link, and stays after a refresh. Only the ten answers travel, never the name.
+const pack=()=>i<0?'':`#at${i}.`+Q.map((_,k)=>R[k]==null?'x':R[k]).join('');
+const unpack=h=>{const m=/^#at(10|\d)\.([012x]{10})$/.exec(h||'');return m&&{i:+m[1],R:[...m[2]].map(c=>c==='x'?null:+c)}};
+const mark=()=>{const h=pack();document.querySelectorAll('a.lang').forEach(a=>a.setAttribute('href',a.getAttribute('href').split('#')[0]+h));try{history.replaceState({qz:h},'',location.pathname+location.search)}catch(e){}};
 const petal=(k,r=92)=>{const a=(k*36-90)*Math.PI/180,p=(d,o)=>[(Math.cos(a+o)*d).toFixed(1),(Math.sin(a+o)*d).toFixed(1)];return `M${p(26,0)} C${p(48,-.42)} ${p(80,-.3)} ${p(r,0)} C${p(80,.3)} ${p(48,.42)} ${p(26,0)}Z`};
 function flower(){const n=R.filter(x=>x!=null).length;$('fl').innerHTML=Q.map((_,k)=>`<path class="pt ${R[k]==null?'':R[k]===0?'y':'n'}" d="${petal(k)}"/>`).join('')+`<circle class="qz-mid" r="25"/><text y="10.5">${i<0?'10':R.filter(x=>x===0).length}</text>`;$('fl').setAttribute('aria-label',l?`${n} of 10 petals open`:`10 में से ${n} पंखुड़ियाँ खिलीं`)}
 function draw(){const end=i>9;$('intro').hidden=i>=0;page.classList.toggle('qz-on',i>=0);$('q').hidden=i<0||end;$('end').hidden=!end;flower();
  if(i>=0&&!end){const q=Q[i],r=R[i];$('no').textContent=t('no',i+1);$('t').textContent=q.q[l];$('op').replaceChildren(...ORD[i].map(k=>{const b=document.createElement('button');b.type='button';b.textContent=q.o[k][l];b.disabled=r!=null;if(r!=null){if(k===0)b.dataset.r='y';else if(k===r)b.dataset.r='n'}b.onclick=()=>{R[i]=k;draw();$('nx').focus({preventScroll:true});$('ex').scrollIntoView({block:'nearest'})};return b}));
   $('ex').hidden=r==null;if(r!=null){$('v').textContent=r===0?t('y'):t('n')+q.o[0][l];$('e').textContent=q.e[l];$('a').textContent=q.a[l];$('nx').textContent=t(i===9?'fin':'nx')}}
- if(end){const n=R.filter(x=>x===0).length;$('sc').textContent=t('sc',n);$('sm').textContent=t(n>6?'hi':'lo')}}
+ if(end){const n=R.filter(x=>x===0).length;$('sc').textContent=t('sc',n);$('sm').textContent=t(n>6?'hi':'lo')}mark()}
 const go=n=>{i=n;$('cert').hidden=true;draw();scrollTo(0,0);(i>9?$('sc'):$('t')).focus({preventScroll:true})};
 async function cert(){const nm=$('nm').value.trim();if(!nm){$('nm').focus();return}
  const W=1600,H=1130,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d'),F='Co,Td,serif',S='Dm,Mk,sans-serif';
@@ -41,4 +45,5 @@ async function cert(){const nm=$('nm').value.trim();if(!nm){$('nm').focus();retu
  c.toBlob(b=>{file=b&&new File([b],'nyayshakti-certificate.png',{type:'image/png'});let ok=false;try{ok=!!(file&&navigator.canShare&&navigator.canShare({files:[file]}))}catch(e){}$('share').hidden=!ok},'image/png')}
 $('start').onclick=()=>go(0);$('nx').onclick=()=>go(i+1);$('mk').onclick=cert;$('nm').onkeydown=e=>{if(e.key==='Enter')cert()};$('again').onclick=()=>{R=[];$('nm').value='';file=null;go(0)};
 $('save').onclick=()=>{if(!file)return;const a=document.createElement('a'),u=URL.createObjectURL(file);a.href=u;a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),9000)};
-$('share').onclick=()=>{if(file)navigator.share({files:[file]}).catch(()=>{})};draw()}
+$('share').onclick=()=>{if(file)navigator.share({files:[file]}).catch(()=>{})};
+const at=unpack(location.hash)||unpack(history.state&&history.state.qz);if(at){i=at.i;R=at.R}draw()}

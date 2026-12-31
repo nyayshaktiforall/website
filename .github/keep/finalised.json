@@ -29,5 +29,6 @@
 {"say":"Visits are counted without cookies","where":["privacy/index.html"],"must":"cookie"},
 {"say":"Google knows the Trust’s facts","where":["index.html","hi/index.html"],"must":"application/ld\\+json"},
 {"say":"The quiz never sends or keeps a student's name","where":["quiz.js"],"never":"fetch\\(|XMLHttpRequest|sendBeacon|localStorage|sessionStorage|goatcounter|script\\.google"},
-{"say":"The quiz tells the student that the name stays on the phone","where":["quiz/index.html","hi/quiz/index.html"],"must":"Your name stays on this phone|आपका नाम इसी फ़ोन पर रहता है"}
+{"say":"The quiz tells the student that the name stays on the phone","where":["quiz/index.html","hi/quiz/index.html"],"must":"Your name stays on this phone|आपका नाम इसी फ़ोन पर रहता है"},
+  {"say": "The quiz keeps the student's place when the language is changed", "where": ["quiz.js"], "must": ["a\\.lang", "#at", "unpack\\(location\\.hash\\)"]}
 ]
