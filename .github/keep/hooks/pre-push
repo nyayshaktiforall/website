@@ -1,0 +1,3 @@
+#!/bin/sh
+# no push without the approval of Adv. Anuj Kumar Dhaka
+exec node .github/keep/keep.js

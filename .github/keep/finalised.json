@@ -32,5 +32,8 @@
 {"say":"The quiz tells the student that the name stays on the phone","where":["quiz/index.html","hi/quiz/index.html"],"must":"Your name stays on this phone|आपका नाम इसी फ़ोन पर रहता है"},
   {"say": "The quiz keeps the student's place when the language is changed", "where": ["quiz.js"], "must": ["a\\.lang", "#at", "unpack\\(location\\.hash\\)"]},
   {"say": "The opening shows the Delhi Lok Adalat above the three doors until 9 January, and the quiz until 26 January", "where": ["index.html", "hi/index.html"], "must": ["class=\"gn\" href=\"/(hi/)?lok-adalat/\" data-from=\"2026-12-31\" data-until=\"2027-01-09\"", "class=\"gn\" href=\"/(hi/)?quiz/\" data-from=\"2027-01-10\" data-until=\"2027-01-26\"", "class=\"gn lo\" href=\"/(hi/)?quiz/\""]},
-  {"say": "New Year in the opening: diyas and fireworks from 31 December to 3 January, without sound", "where": ["fest.js"], "must": ["नव वर्ष 2027 की शुभकामनाएँ", "Happy New Year 2027"], "never": "new Audio|<audio"}
+  {"say": "New Year in the opening: diyas and fireworks from 31 December to 3 January, without sound", "where": ["fest.js"], "must": ["नव वर्ष 2027 की शुभकामनाएँ", "Happy New Year 2027"], "never": "new Audio|<audio"},
+  {"say": "No change without the approval of Adv. Anuj Kumar Dhaka", "where": [".github/keep/keep.js"], "must": "lock\\.js'\\)\\.yes\\(\\)"},
+  {"say": "A change without his yes is put back by itself", "where": [".github/workflows/keep.yml"], "must": ["lock\\.js --putback", "contents: write"]},
+  {"say": "The rule is written for every Claude chat that works on the website", "where": [".claude/CLAUDE.md"], "must": "His approval is mandatory"}
 ]
