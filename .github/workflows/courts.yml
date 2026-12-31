@@ -34,6 +34,7 @@ jobs:
           git config user.name "Nyayshakti website"
           git config user.email "Nyayshaktiforall@gmail.com"
           git add data .github/courts/state.json .github/courts/report.md
+          git add sitemap.xml || true
           git add .github/courts/links.md || true
           git add .github/courts/notices.md || true
           git diff --cached --quiet && exit 0

@@ -32,3 +32,5 @@ notes.unshift('# Courts read on '+g.today_()+'\n\n'+pages+' pages read, '+bad+' 
 fs.writeFileSync(HERE+'/report.md',notes.join('\n\n')+'\n');console.log(notes.join('\n\n'));if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,notes.join('\n\n')+'\n');
 /* the list for the Search button on every page. If it fails, yesterday's list stays */
 try{require('./search.js')}catch(e){console.log('Search list not made: '+e.message)}
+/* the dates in sitemap.xml, for Google */
+try{require('./sitemap.js')}catch(e){console.log('Sitemap dates not changed: '+e.message)}
