@@ -1,6 +1,6 @@
 # Official links, 2026-12-31
 
-280 links. 241 opened today.
+285 links. 251 opened today.
 
 ## Page not found (0)
 

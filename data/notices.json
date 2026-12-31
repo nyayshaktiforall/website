@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T04:30:48.904Z",
+ "at": "2026-12-31T12:14:12.903Z",
  "read": {
   "sc": "2026-12-31",
   "dhc": "2026-12-31",
@@ -19,6 +19,18 @@
   "bcd": "2026-12-31"
  },
  "items": [
+  {
+   "id": "dc-weckdn",
+   "src": "dc",
+   "d": [
+    "south"
+   ],
+   "kind": "circular",
+   "title": "Copy of Circular no. 205/Rules/DHC Dated 23.12.2026 received from the Hon’ble High Court of Delhi",
+   "date": "2026-12-31",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/12/2026123178.pdf",
+   "seen": "2026-12-31T12:14:12.903Z"
+  },
   {
    "id": "sc-mveh14",
    "src": "sc",
