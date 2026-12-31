@@ -61,10 +61,10 @@
   "https://www.sci.gov.in/": {
    "ok": "2026-12-31"
   },
-  "https://delhihighcourt.nic.in/web/judges/current": {
+  "https://delhihighcourt.nic.in/web/cause-lists": {
    "ok": "2026-12-31"
   },
-  "https://delhihighcourt.nic.in/web/cause-lists": {
+  "https://delhihighcourt.nic.in/web/judges/current": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/app/physical-display-board": {
@@ -92,46 +92,48 @@
    "ok": "2026-12-31"
   },
   "https://bombayhighcourt.gov.in/": {},
-  "https://highcourt.cg.gov.in/e_services/vclink/vclink.php": {},
   "https://highcourt.cg.gov.in/": {},
+  "https://highcourt.cg.gov.in/e_services/vclink/vclink.php": {},
   "https://gujarathighcourt.nic.in/": {
    "ok": "2026-12-31"
   },
   "https://jkhighcourt.nic.in/": {
    "ok": "2026-12-31"
   },
-  "https://jharkhandhighcourt.nic.in/vc_link": {},
   "https://jharkhandhighcourt.nic.in/": {},
+  "https://jharkhandhighcourt.nic.in/vc_link": {},
   "https://physical-hearing.sci.gov.in/": {},
+  "https://mphc.gov.in/vc/adv-guest": {},
   "https://www.calcuttahighcourt.gov.in/": {},
   "https://ghconline.gov.in/": {},
   "https://highcourt.hp.gov.in/": {},
+  "https://mphc.gov.in/": {},
   "https://hcmadras.tn.gov.in/vc.php": {
-   "ok": "2026-12-31"
-  },
-  "https://karnatakajudiciary.kar.nic.in/": {},
-  "https://hcmimphal.nic.in/VClinks.html": {
    "ok": "2026-12-31"
   },
   "https://hcmadras.tn.gov.in/": {
    "ok": "2026-12-31"
   },
-  "https://highcourt.kerala.gov.in/": {},
   "https://hcmimphal.nic.in/": {
+   "ok": "2026-12-31"
+  },
+  "https://hcmimphal.nic.in/VClinks.html": {
    "ok": "2026-12-31"
   },
   "https://meghalayahighcourt.nic.in/": {
    "ok": "2026-12-31"
   },
+  "https://karnatakajudiciary.kar.nic.in/": {},
   "https://www.orissahighcourt.nic.in/": {
    "ok": "2026-12-31"
   },
+  "https://highcourt.kerala.gov.in/": {},
   "https://patnahighcourt.gov.in/hybrid/list": {},
   "https://patnahighcourt.gov.in/": {},
-  "https://hcs.gov.in/": {},
   "https://hcraj.nic.in/": {
    "ok": "2026-12-31"
   },
+  "https://hcs.gov.in/": {},
   "https://thc.nic.in/vc.html": {
    "ok": "2026-12-31"
   },
@@ -144,10 +146,10 @@
   "https://highcourtofuttarakhand.gov.in/": {
    "ok": "2026-12-31"
   },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/andaman": {
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/ap": {
    "ok": "2026-12-31"
   },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/ap": {
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/andaman": {
    "ok": "2026-12-31"
   },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/arunachal": {
@@ -156,11 +158,10 @@
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/assam": {
    "ok": "2026-12-31"
   },
-  "https://mphc.gov.in/vc/adv-guest": {},
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/chandigarh_district_court": {
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/bihar": {
    "ok": "2026-12-31"
   },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/bihar": {
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/chandigarh_district_court": {
    "ok": "2026-12-31"
   },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/chhattisgarh": {
@@ -172,13 +173,12 @@
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/damandiu": {
    "ok": "2026-12-31"
   },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/goa": {
-   "ok": "2026-12-31"
-  },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/delhi": {
    "ok": "2026-12-31"
   },
-  "https://mphc.gov.in/": {},
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/goa": {
+   "ok": "2026-12-31"
+  },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/gujarat": {
    "ok": "2026-12-31"
   },
@@ -191,13 +191,13 @@
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/jk": {
    "ok": "2026-12-31"
   },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/kerala": {
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/jharkhand": {
    "ok": "2026-12-31"
   },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/karnataka": {
    "ok": "2026-12-31"
   },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/jharkhand": {
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/kerala": {
    "ok": "2026-12-31"
   },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/ladakh": {
@@ -209,25 +209,25 @@
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/mp": {
    "ok": "2026-12-31"
   },
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/maharashtra": {
+   "ok": "2026-12-31"
+  },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/manipur": {
    "ok": "2026-12-31"
   },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/maharashtra": {
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/meghalaya": {
    "ok": "2026-12-31"
   },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/mizoram": {
    "ok": "2026-12-31"
   },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/meghalaya": {
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/nagaland": {
    "ok": "2026-12-31"
   },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/odisha": {
    "ok": "2026-12-31"
   },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/puducherry": {
-   "ok": "2026-12-31"
-  },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/nagaland": {
    "ok": "2026-12-31"
   },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/punjab": {
@@ -239,34 +239,35 @@
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/sikkim": {
    "ok": "2026-12-31"
   },
+  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/tn": {
+   "ok": "2026-12-31"
+  },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/telangana": {
    "ok": "2026-12-31"
   },
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/tripura": {
    "ok": "2026-12-31"
   },
-  "https://phhc.gov.in/home.php?search_param=vc_final": {},
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/up": {
    "ok": "2026-12-31"
   },
-  "https://ecourts.gov.in/ecourts2.0/?p=dist_court/tn": {
-   "ok": "2026-12-31"
-  },
-  "https://phhc.gov.in/": {},
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/uttarakhand": {
    "ok": "2026-12-30"
   },
-  "https://efiling.ecourts.gov.in/": {},
   "https://ecourts.gov.in/ecourts2.0/?p=dist_court/wb": {
    "ok": "2026-12-31"
   },
   "https://vcourts.gov.in/virtualcourt/": {
    "ok": "2026-12-31"
   },
+  "https://efiling.ecourts.gov.in/": {},
+  "https://centraldelhi.dcourts.gov.in/judges-on-leave/": {
+   "ok": "2026-12-31"
+  },
   "https://centraldelhi.dcourts.gov.in/document-category/circular-notices/": {
    "ok": "2026-12-31"
   },
-  "https://centraldelhi.dcourts.gov.in/judges-on-leave/": {
+  "https://centraldelhi.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://centraldelhi.dcourts.gov.in/police-station-wise-magistrate/": {
@@ -275,10 +276,7 @@
   "https://centraldelhi.dcourts.gov.in/list-of-judges/": {
    "ok": "2026-12-31"
   },
-  "https://centraldelhi.dcourts.gov.in/duty-magistrate/": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec014110a1994471c595f7583ef1b74b/uploads/2026/12/2026122460.pdf": {
+  "https://centraldelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec014110a1994471c595f7583ef1b74b/uploads/2026/12/2026122324.pdf": {
@@ -287,31 +285,30 @@
   "https://cdnbbsr.s3waas.gov.in/s3ec014110a1994471c595f7583ef1b74b/uploads/2026/12/2026122417.pdf": {
    "ok": "2026-12-31"
   },
-  "https://centraldelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
+  "https://westdelhi.dcourts.gov.in/document-category/circular-notices/": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec014110a1994471c595f7583ef1b74b/uploads/2026/12/2026122460.pdf": {
    "ok": "2026-12-31"
   },
   "https://westdelhi.dcourts.gov.in/judges-on-leave/": {
    "ok": "2026-12-31"
   },
-  "https://westdelhi.dcourts.gov.in/document-category/circular-notices/": {
+  "https://westdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://westdelhi.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec01a2186aa7c086b46ad4e8bf81e2a3/uploads/2026/12/2026122396.pdf": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec01a2186aa7c086b46ad4e8bf81e2a3/uploads/2026/12/2026122355.pdf": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec01a2186aa7c086b46ad4e8bf81e2a3/uploads/2026/12/2026122355.pdf": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec01a2186aa7c086b46ad4e8bf81e2a3/uploads/2026/12/2026122396.pdf": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec01a2186aa7c086b46ad4e8bf81e2a3/uploads/2026/12/2026123075.pdf": {
    "ok": "2026-12-31"
   },
-  "https://westdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
-   "ok": "2026-12-31"
-  },
-  "https://tshc.gov.in/": {},
   "https://westdelhi.dcourts.gov.in/list-of-judges/": {
    "ok": "2026-12-31"
   },
@@ -321,40 +318,46 @@
   "https://newdelhi.dcourts.gov.in/judges-on-leave/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026122345.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026122366.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026122359.pdf": {
-   "ok": "2026-12-31"
-  },
   "https://newdelhi.dcourts.gov.in/document-category/circular-notices/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026122497.pdf": {
-   "ok": "2026-12-31"
-  },
+  "https://phhc.gov.in/home.php?search_param=vc_final": {},
   "https://newdelhi.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://newdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
    "ok": "2026-12-31"
   },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026122345.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026122359.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026122497.pdf": {
+   "ok": "2026-12-31"
+  },
   "https://newdelhi.dcourts.gov.in/list-of-judges/": {
    "ok": "2026-12-31"
   },
+  "https://phhc.gov.in/": {},
   "https://newdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
    "ok": "2026-12-31"
   },
-  "https://northdelhi.dcourts.gov.in/document-category/bail-roster-link-roster/": {
+  "https://northdelhi.dcourts.gov.in/judges-on-leave/": {
    "ok": "2026-12-31"
   },
   "https://northdelhi.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026122232-1.pdf": {
+  "https://northdelhi.dcourts.gov.in/document-category/bail-roster-link-roster/": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2026/12/2026122366.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://tshc.gov.in/": {},
+  "https://northdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://northdelhi.dcourts.gov.in/list-of-judges/": {
@@ -363,76 +366,61 @@
   "https://northdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
    "ok": "2026-12-31"
   },
-  "https://northdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026122255.pdf": {
+  "https://rohini.dcourts.gov.in/judges-on-leave/": {
    "ok": "2026-12-31"
   },
   "https://northdelhi.dcourts.gov.in/document-category/circular-notices/": {
    "ok": "2026-12-31"
   },
-  "https://rohini.dcourts.gov.in/judges-on-leave/": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026122255.pdf": {
    "ok": "2026-12-31"
   },
-  "https://rohini.dcourts.gov.in/document-category/bail-roster-link-roster/": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026122232-1.pdf": {
    "ok": "2026-12-31"
   },
   "https://rohini.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
-  "https://rohini.dcourts.gov.in/police-station-wise-magistrate/": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026122364.pdf": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026122328.pdf": {
+  "https://rohini.dcourts.gov.in/document-category/bail-roster-link-roster/": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026123085.pdf": {
    "ok": "2026-12-31"
   },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026122341.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026122328.pdf": {
+   "ok": "2026-12-31"
+  },
   "https://rohini.dcourts.gov.in/list-of-judges/": {
+   "ok": "2026-12-31"
+  },
+  "https://rohini.dcourts.gov.in/police-station-wise-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://rohini.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026122341.pdf": {
-   "ok": "2026-12-31"
-  },
   "https://rohini.dcourts.gov.in/document-category/circular-notices/": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026122364.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://southwestdelhi.dcourts.gov.in/document-category/link-roster/": {
    "ok": "2026-12-31"
   },
   "https://southwestdelhi.dcourts.gov.in/judges-on-leave/": {
    "ok": "2026-12-31"
   },
+  "https://southwestdelhi.dcourts.gov.in/document-category/link-roster/": {
+   "ok": "2026-12-31"
+  },
   "https://southwestdelhi.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
-  "https://southwestdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122447.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122469.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122498.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122429.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122475.pdf": {
-   "ok": "2026-12-31"
-  },
   "https://southwestdelhi.dcourts.gov.in/list-of-judges/": {
+   "ok": "2026-12-31"
+  },
+  "https://southwestdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://southwestdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
@@ -441,7 +429,7 @@
   "https://southwestdelhi.dcourts.gov.in/document-category/circular-notices/": {
    "ok": "2026-12-31"
   },
-  "https://southdelhi.dcourts.gov.in/judges-on-leave/": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122429.pdf": {
    "ok": "2026-12-31"
   },
   "https://southwestdelhi.dcourts.gov.in/document/bail-roster-w-e-f-25-11-2026-pdf-173kb/": {
@@ -450,13 +438,28 @@
   "https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/11/2026113033.pdf": {
    "ok": "2026-12-31"
   },
-  "https://southdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122469.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122447.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://southdelhi.dcourts.gov.in/judges-on-leave/": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122498.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0298c39996bf1543e974747a2549b3/uploads/2026/12/2026122475.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/12/20261210100.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/12/2026121046.pdf": {
    "ok": "2026-12-31"
   },
   "https://southdelhi.dcourts.gov.in/duty-magistrate/": {
-   "ok": "2026-12-31"
-  },
-  "https://southdelhi.dcourts.gov.in/list-of-judges/": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/12/2026122291.pdf": {
@@ -465,28 +468,28 @@
   "https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/12/2026122322.pdf": {
    "ok": "2026-12-31"
   },
-  "https://southdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
+  "https://southdelhi.dcourts.gov.in/list-of-judges/": {
    "ok": "2026-12-31"
   },
   "https://southdelhi.dcourts.gov.in/document-category/circular-notices/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/12/2026121046.pdf": {
+  "https://southdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
    "ok": "2026-12-31"
   },
-  "https://southeastdelhi.dcourts.gov.in/judges-on-leave/": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/12/20261210100.pdf": {
+  "https://southdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://southeastdelhi.dcourts.gov.in/document-category/circular-notices/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/11/2026112655.pdf": {
+  "https://southeastdelhi.dcourts.gov.in/judges-on-leave/": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/12/2026122348.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/11/2026112655.pdf": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/12/2026122347.pdf": {
@@ -495,19 +498,16 @@
   "https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/12/2026122385.pdf": {
    "ok": "2026-12-31"
   },
-  "https://southeastdelhi.dcourts.gov.in/duty-magistrate/": {
-   "ok": "2026-12-31"
-  },
   "https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/12/2026122352.pdf": {
    "ok": "2026-12-31"
   },
-  "https://northdelhi.dcourts.gov.in/judges-on-leave/": {
-   "ok": "2026-12-31"
-  },
-  "https://southeastdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
+  "https://southeastdelhi.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://southeastdelhi.dcourts.gov.in/list-of-judges/": {
+   "ok": "2026-12-31"
+  },
+  "https://southeastdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://southeastdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
@@ -516,43 +516,43 @@
   "https://eastdelhi.dcourts.gov.in/judges-on-leave/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec020afa92fc0f8a9cf051bf2961b06a/uploads/2026/12/2026122645-1.pdf": {
+  "https://eastdelhi.dcourts.gov.in/document-category/circular-notices/": {
    "ok": "2026-12-31"
   },
-  "https://eastdelhi.dcourts.gov.in/duty-magistrate/": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec020afa92fc0f8a9cf051bf2961b06a/uploads/2026/12/2026122645-1.pdf": {
    "ok": "2026-12-31"
   },
   "https://eastdelhi.dcourts.gov.in/police-station-wise-magistrate/": {
    "ok": "2026-12-31"
   },
-  "https://eastdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
+  "https://eastdelhi.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://eastdelhi.dcourts.gov.in/list-of-judges/": {
    "ok": "2026-12-31"
   },
-  "https://eastdelhi.dcourts.gov.in/document-category/circular-notices/": {
+  "https://eastdelhi.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
    "ok": "2026-12-31"
   },
   "https://northeast.dcourts.gov.in/judges-on-leave/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2026/12/2026122438-1.pdf": {
-   "ok": "2026-12-31"
-  },
   "https://northeast.dcourts.gov.in/document-category/circular-notices/": {
-   "ok": "2026-12-31"
-  },
-  "https://northeast.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://northeast.dcourts.gov.in/list-of-judges/": {
    "ok": "2026-12-31"
   },
-  "https://northeast.dcourts.gov.in/police-station-wise-magistrate/": {
+  "https://northeast.dcourts.gov.in/duty-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://northeast.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2026/12/2026122438-1.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://northeast.dcourts.gov.in/police-station-wise-magistrate/": {
    "ok": "2026-12-31"
   },
   "https://shahdara.dcourts.gov.in/judges-on-leave/": {
@@ -573,13 +573,10 @@
   "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/09/2026090138.pdf": {
    "ok": "2026-12-31"
   },
-  "https://shahdara.dcourts.gov.in/list-of-judges/": {
-   "ok": "2026-12-31"
-  },
-  "https://delhihighcourt.nic.in/files/2026-10/calender/calendar-2027.pdf": {
-   "ok": "2026-12-31"
-  },
   "https://shahdara.dcourts.gov.in/police-station-wise-magistrate/": {
+   "ok": "2026-12-31"
+  },
+  "https://shahdara.dcourts.gov.in/list-of-judges/": {
    "ok": "2026-12-31"
   },
   "https://shahdara.dcourts.gov.in/cause-list-%e2%81%84-daily-board/": {
@@ -588,35 +585,32 @@
   "https://www.sci.gov.in/calendar/": {
    "ok": "2026-12-31"
   },
+  "https://delhihighcourt.nic.in/files/2026-10/calender/calendar-2027.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040989.pdf": {
+   "ok": "2026-12-31"
+  },
   "https://delhihighcourt.nic.in/web/vc-rules": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040934.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040955.pdf": {
    "ok": "2026-12-31"
   },
   "https://ecommitteesci.gov.in/video-conference-hearing-in-district-courts/": {
    "ok": "2026-12-31"
   },
   "https://delhipolice.gov.in/": {},
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040974.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040924.pdf": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040955.pdf": {
    "ok": "2026-12-31"
   },
   "https://pay.ecourts.gov.in/": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040940.pdf": {
-   "ok": "2026-12-31"
-  },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040986.pdf": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040924.pdf": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040946.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040934.pdf": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040988.pdf": {
@@ -625,38 +619,46 @@
   "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040996.pdf": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040995.pdf": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040911.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040974.pdf": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040962.pdf": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040989.pdf": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040940.pdf": {
    "ok": "2026-12-31"
   },
-  "https://delhipolice.gov.in/RTImanualFiles/71346_Manual%201.pdf": {},
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040986.pdf": {
+   "ok": "2026-12-31"
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040995.pdf": {
+   "ok": "2026-12-31"
+  },
   "https://delhihighcourt.nic.in/files/announcements/downloadfile_adupync8.pdf": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/files/announcements/downloadfile_2pxd71re.pdf": {
    "ok": "2026-12-31"
   },
-  "https://delhihighcourt.nic.in/files/announcements/downloadfile_t3kj5w6b.pdf": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040928.pdf": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/files/announcements/downloadfile_bf49033x.pdf": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040911.pdf": {
+  "https://delhihighcourt.nic.in/files/announcements/downloadfile_t3kj5w6b.pdf": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/files/2025-12/announcements/adjournment_slip.pdf": {
    "ok": "2026-12-31"
   },
-  "https://delhihighcourt.nic.in/files/announcements/downloadfile_kud67psj.pdf": {
+  "https://delhihighcourt.nic.in/files/announcements/downloadfile_2uyn5w9s.pdf": {
    "ok": "2026-12-31"
   },
-  "https://delhihighcourt.nic.in/files/announcements/downloadfile_2uyn5w9s.pdf": {
+  "https://delhihighcourt.nic.in/files/announcements/downloadfile_kud67psj.pdf": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/files/announcements/downloadfile_hfp32gfb.pdf": {
@@ -674,31 +676,31 @@
   "https://delhihighcourt.nic.in/files/announcements/downloadfile_tynguezv.pdf": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec021160453108d3e537255e9f7b931f/uploads/2023/04/2023040928.pdf": {
+  "https://delhihighcourt.nic.in/files/announcements/downloadfile_stnsyu8c.pdf": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/files/announcements/downloadfile_wmmefa41.pdf": {
    "ok": "2026-12-31"
   },
-  "https://delhihighcourt.nic.in/files/announcements/downloadfile_stnsyu8c.pdf": {
+  "https://delhihighcourt.nic.in/files/2025-04/announcements/150177807067850090cd440.pdf": {
    "ok": "2026-12-31"
   },
   "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2024/01/2024011779.pdf": {
    "ok": "2026-12-31"
   },
-  "https://delhihighcourt.nic.in/files/2025-04/announcements/150177807067850090cd440.pdf": {
+  "https://www.sci.gov.in/forms/": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/files/announcements/downloadfile_ea9sigct.pdf": {
    "ok": "2026-12-31"
   },
-  "https://cdnbbsr.s3waas.gov.in/s3ec04e0126439e08ddfbdf4faa952dc91/uploads/2024/07/2024072220.pdf": {
+  "https://delhihighcourt.nic.in/files/announcements/downloadfile_1227zy87.pdf": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/files/announcements/downloadfile_cuam42bv.pdf": {
    "ok": "2026-12-31"
   },
-  "https://delhihighcourt.nic.in/files/announcements/downloadfile_1227zy87.pdf": {
+  "https://cdnbbsr.s3waas.gov.in/s3ec04e0126439e08ddfbdf4faa952dc91/uploads/2024/07/2024072220.pdf": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/files/announcements/downloadfile_6g9bf7pb.pdf": {
@@ -713,12 +715,13 @@
   "https://nalsa.gov.in": {
    "ok": "2026-12-31"
   },
-  "https://delhi.nalsa.gov.in": {
+  "https://sclsc.gov.in/": {},
+  "https://sclsc.gov.in/forms": {},
+  "https://delhipolice.gov.in/RTImanualFiles/71346_Manual%201.pdf": {},
+  "https://haryana.nalsa.gov.in/lok-adalat/": {
    "ok": "2026-12-31"
   },
-  "https://sclsc.gov.in/forms": {},
-  "https://sclsc.gov.in/": {},
-  "https://haryana.nalsa.gov.in/lok-adalat/": {
+  "https://delhi.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
   "https://andhrapradesh.nalsa.gov.in": {
@@ -730,23 +733,23 @@
   "https://assam.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
-  "https://chhattisgarh.nalsa.gov.in": {
-   "ok": "2026-12-31"
-  },
   "https://goa.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
-  "https://gujarat.nalsa.gov.in": {
+  "https://chhattisgarh.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
   "https://www.patnahighcourt.gov.in/bslsa": {},
+  "https://gujarat.nalsa.gov.in": {
+   "ok": "2026-12-31"
+  },
+  "https://haryana.nalsa.gov.in": {
+   "ok": "2026-12-31"
+  },
   "https://himachalpradesh.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
   "https://jammukashmir.nalsa.gov.in": {
-   "ok": "2026-12-31"
-  },
-  "https://haryana.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
   "https://karnataka.nalsa.gov.in": {
@@ -755,13 +758,10 @@
   "https://kerala.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
-  "https://www.sci.gov.in/forms/": {
+  "https://maharashtra.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
   "https://madhyapradesh.nalsa.gov.in": {
-   "ok": "2026-12-31"
-  },
-  "https://maharashtra.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
   "https://manipur.nalsa.gov.in": {
@@ -770,10 +770,10 @@
   "https://meghalaya.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
-  "https://nagaland.nalsa.gov.in": {
+  "https://nalsa.gov.in/directory/": {
    "ok": "2026-12-31"
   },
-  "https://nalsa.gov.in/directory/": {
+  "https://nagaland.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
   "https://punjab.nalsa.gov.in": {
@@ -785,10 +785,10 @@
   "https://mizoram.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
-  "https://sikkim.nalsa.gov.in": {
+  "https://tamilnadu.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
-  "https://tamilnadu.nalsa.gov.in": {
+  "https://sikkim.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
   "https://telangana.nalsa.gov.in": {
@@ -812,10 +812,10 @@
   "https://damananddiu.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
-  "https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/1981/volume%202/Part%20I/khatri%20and%20others_state%20of%20bihar%20%26%20ors._1698995482.pdf": {},
   "https://ladakh.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
+  "https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/1981/volume%202/Part%20I/khatri%20and%20others_state%20of%20bihar%20%26%20ors._1698995482.pdf": {},
   "https://puducherry.nalsa.gov.in": {
    "ok": "2026-12-31"
   },
@@ -823,28 +823,28 @@
    "ok": "2026-12-31"
   },
   "https://digiscr.sci.gov.in/admin/judgement_file/judgement_pdf/2020/volume%2013/Part%20I/2020_13_1093-1174_1702451964.pdf": {},
-  "https://digiscr.sci.gov.in/": {},
-  "https://cybercrime.gov.in": {},
   "https://www.ndl.gov.in/lw_document/supreme_court_india/supreme_court/32283": {},
-  "https://delhihighcourt.nic.in/web/notifications-practice-directions": {
+  "https://cybercrime.gov.in": {},
+  "https://digiscr.sci.gov.in/": {},
+  "https://www.sci.gov.in/notices-and-circulars/": {
    "ok": "2026-12-31"
   },
-  "https://www.sci.gov.in/notices-and-circulars/": {
+  "https://delhihighcourt.nic.in/web/notifications-practice-directions": {
    "ok": "2026-12-31"
   },
   "https://delhihighcourt.nic.in/web/judgement/fetch-data": {
    "ok": "2026-12-31"
   },
-  "https://delhi.nalsa.gov.in/notifications/": {
-   "ok": "2026-12-31"
-  },
   "https://nalsa.gov.in/lok-adalats/": {
    "ok": "2026-12-31"
   },
-  "https://api.sci.gov.in/jonew/judis/39112.pdf": {
+  "https://delhi.nalsa.gov.in/notifications/": {
    "ok": "2026-12-31"
   },
   "https://delhicourts.nic.in/": {
+   "ok": "2026-12-31"
+  },
+  "https://api.sci.gov.in/jonew/judis/39112.pdf": {
    "ok": "2026-12-31"
   },
   "https://api.sci.gov.in/supremecourt/2021/27955/27955_2021_5_1505_36261_Judgement_11-Jul-2022.pdf": {

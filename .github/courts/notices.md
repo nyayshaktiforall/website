@@ -17,8 +17,8 @@
 - nalsa: 0
 - bcd: 1
 
-## New this time (1)
-- 2026-12-31 dc circular: [Copy of Circular no. 205/Rules/DHC Dated 23.12.2026 received from the Hon’ble High Court of Delhi](https://cdnbbsr.s3waas.gov.in/s3ec02bd85282513da4089c441926e1975/uploads/2026/12/2026123178.pdf) `dc-weckdn`
+## New this time (0)
+
 
 ## Left out (269)
 - staff | sc | Notice dated 19.11.2026 regarding destruction of records
