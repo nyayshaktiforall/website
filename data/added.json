@@ -2,9 +2,22 @@
  "about": "Kept by hand for nyayshakti.org. items: notices from websites the reader cannot open, such as the Bar Council of India (from = when it appears). hold: ids to keep off the website. hi: Hindi titles for items in notices.json.",
  "hold": [
   "bci-public-adv-4gkpts",
-  "bci-age-limit--ffbw6v"
+  "bci-age-limit--ffbw6v",
+  "dslsa-hkalut",
+  "dslsa-1buvpmx"
  ],
  "items": [
+  {
+   "id": "gov-cmaws-2027-01",
+   "src": "gov",
+   "kind": "circular",
+   "title": "Chief Minister Advocates Welfare Scheme (CMAWS), Delhi Government: opening of the portal for fresh applications from 01.01.2027 to 15.01.2027",
+   "hi": "मुख्यमंत्री अधिवक्ता कल्याण योजना (CMAWS), दिल्ली सरकार: नए आवेदन के लिए पोर्टल 01.01.2027 से 15.01.2027 तक",
+   "date": "2026-12-31",
+   "until": "2027-01-15",
+   "url": "https://cmaws.delhi.gov.in/cmawsadmin/notices/6b3627662e9b2notice%20dt.pdf",
+   "from": "2026-12-31T12:46:23Z"
+  },
   {
    "id": "bci-public-adv-4gkpts",
    "src": "bci",
