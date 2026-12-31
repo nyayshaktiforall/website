@@ -24,6 +24,8 @@ const K={
 '/equal-justice/':'men man purush false equal|पुरुष झूठा बराबर',
 '/police/':'police station thana number phone dcp sho|पुलिस थाना नंबर',
 '/mediation/':'mediation settlement settle samjhauta compromise|मध्यस्थता समझौता सुलह',
+'/lok-adalat/':'lok adalat challan chalan chalaan traffic token slip parchi gaadi vehicle 9 january dslsa settle|लोक अदालत चालान ट्रैफ़िक पर्ची गाड़ी टोकन निपटाना',
+'/quiz/':'quiz constitution samvidhan prashnottari sawal question certificate pramanpatra school class|क्विज़ प्रश्नोत्तरी संविधान सवाल प्रमाणपत्र स्कूल कक्षा',
 '/courts/':'video vc webex link hearing join cause list court judge peshi|वीडियो लिंक पेशी वाद सूची अदालत कोर्ट',
 '/rosters/':'roster leave duty magistrate bail judge chutti absent|रोस्टर अवकाश छुट्टी ड्यूटी मजिस्ट्रेट न्यायाधीश',
 '/calendar/':'calendar holiday chutti vacation closed open date|कैलेंडर छुट्टी अवकाश बंद',

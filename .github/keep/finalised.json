@@ -27,5 +27,7 @@
 {"say":"Reasons for judges’ leave are never shown","where":["data/courts.json"],"never":"medical leave|earned leave|casual leave|maternity|illness"},
 {"say":"Bar Council of India items wait for approval","where":["data/notices.json"],"never":"\"src\":\"bci\""},
 {"say":"Visits are counted without cookies","where":["privacy/index.html"],"must":"cookie"},
-{"say":"Google knows the Trust’s facts","where":["index.html","hi/index.html"],"must":"application/ld\\+json"}
+{"say":"Google knows the Trust’s facts","where":["index.html","hi/index.html"],"must":"application/ld\\+json"},
+{"say":"The quiz never sends or keeps a student's name","where":["quiz.js"],"never":"fetch\\(|XMLHttpRequest|sendBeacon|localStorage|sessionStorage|goatcounter|script\\.google"},
+{"say":"The quiz tells the student that the name stays on the phone","where":["quiz/index.html","hi/quiz/index.html"],"must":"Your name stays on this phone|आपका नाम इसी फ़ोन पर रहता है"}
 ]
