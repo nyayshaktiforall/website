@@ -15,15 +15,14 @@
 - dc-northeast: 4
 - could not read https://shahdara.dcourts.gov.in/document-category/circular-notices/
 - dc-shahdara: 0 (0 of 1 pages read)
-- could not read https://dslsa.org/
-- dslsa: 1 (2 of 3 pages read)
+- dslsa: 2
 - nalsa: 0
 - bcd: 1
 
-## New this time (0)
+## New this time (1)
+- 2026-11-06 dslsa circular: [Notice for empanelment on Specialised Panel of DSLSA](https://dslsa.org/06-11-2026-notice-for-empanelment-on-specialised-panel-of-dslsa/) `dslsa-hkalut`
 
-
-## Left out (200)
+## Left out (230)
 - staff | sc | Notice dated 19.11.2026 regarding destruction of records
 - over | sc | Downtime of Network and Internet Services during 08.11.2026 to 12.11.2026
 - staff | dhc | Amendment to the ’Delhi District Courts Establishment (Appointment and Conditions of Service) Rules, 2012’ in 
@@ -220,4 +219,33 @@
 - roster | dc-northeast | Duty Roster for the month of January 2027
 - roster | dc-northeast | Evening Court Roster for the month of January-2027
 - over | dslsa | Notification regarding National Lok Adalat to be held on 12.12.2026
+- staff | dslsa | Corrigendum:- Correction in the Final Result of Empanelment of Advocates for South-West DLSA
+- staff | dslsa | Last and final opportunity for verification of documents for the post Clerk-cum-Research Assistant (On Short-T
+- staff | dslsa | Extension of term of empanelment of 112 Legal Services Advocates on various panels of South-West, DLSA
+- staff | dslsa | Extension of term of empanelment of 19 Legal Services Advocates on various panels of South-East, DLSA
+- staff | dslsa | Extension of term of empanelment of 38 Legal Services Advocates on various panels of North-East DLSA
+- staff | dslsa | Extension of term of empanelment of 7 Legal Services Advocates on Civil Panel of Central DLSA
+- staff | dslsa | Extension of term of empanelment of 4 Legal Services Advocates on Labour Panel of Central-II, DLSA, RADC
+- staff | dslsa | Final result for empanelment of Legal Services Advocates (LSAs) on Regular Panel of South-west DLSA
+- staff | dslsa | Office order regarding appointed on Counsellor Panel from waiting list
+- staff | dslsa | Office order regarding reconstitution of the All India Legal Aid Cell on Child Rights (AILACCR) Panel
+- staff | dslsa | Appointment of Senior Advocate to the Reconstituted All India Legal Aid Cell on Child Rights (AILACCR) Panel o
+- other | dslsa | List of Incomplete or Incorrect Applications for Removal of Discrepancies
+- staff | dslsa | List of Rejected Candidates due to Less Experience, Applied on more than One Panel and Multiple Applications
+- staff | dslsa | List of Eligible Candidates for Document Verification of Specialised Panel of Dslsa
+- staff | dslsa | Schedule for Verification of Documents for the Post of LCCRA
+- staff | dslsa | Public Notice & List of Accepted and Rejected Applications for the Post of LCCRA
+- staff | dslsa | Public Notice for the post of Translator (Hindi to English and vice versa) on contractual basis
+- staff | dslsa | Extension of empanelment term of 108 Legal Services Advocates on various panels of East DLSA
+- staff | dslsa | Extension order of Counsellor 01.12.2026 till 28.02.2027
+- staff | dslsa | Extension of term of empanelment of CWC LSAs
+- staff | dslsa | Corrigendum in respect of LADCS of West DLSA
+- staff | dslsa | Extension of empanelment term of 79 Panel of Legal Services Advocates North DLSA
+- staff | dslsa | Click here to Apply for the post of Law Clerk-cum-Research Assistant (LCCRA) in the DSLSA, purely on short-ter
+- staff | dslsa | Extension of empanelment term of 45 Panel of Legal Services Advocates South DLSA
+- staff | dslsa | Extension of empanelment term of 113 Legal Services Advocates on various panels of South-West DLSA
+- staff | dslsa | Final Result for empanelment of Legal Services Advocates (LSAs) on Regular Panel of North-East DLSA
+- person | dslsa | Corrigendum regarding tenure extension of Sh. Rajeev Mittal, Chief LADC, West DLSA
+- person | dslsa | Corrigendum regarding tenure extension of Ms. Shivani Gupta, Assistant LADC, South DLSA
+- person | dslsa | Corrigendum regarding tenure extension of Sh. Ram Krishan Gupta, Deputy LADC, South DLSA
 - over | nalsa | Disposal of National Lok Adalat held on 12.09.2026
