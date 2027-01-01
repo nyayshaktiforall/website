@@ -1,17 +1,17 @@
-# Notices read on 2026-12-31
+# Notices read on 2027-01-01
 
 - sc: 7
 - dhc: 5
 - dc-central: 0
 - dc-west: 1
-- dc-newdelhi: 2
+- dc-newdelhi: 0
 - dc-north: 6
 - dc-northwest: 8
 - dc-southwest: 0
 - dc-south: 2
 - dc-southeast: 1
-- dc-east: 2
-- dc-northeast: 4
+- dc-east: 0
+- dc-northeast: 0
 - dc-shahdara: 0
 - dslsa: 2
 - nalsa: 0
@@ -20,7 +20,7 @@
 ## New this time (0)
 
 
-## Left out (269)
+## Left out (277)
 - staff | sc | Notice dated 19.11.2026 regarding destruction of records
 - over | sc | Downtime of Network and Internet Services during 08.11.2026 to 12.11.2026
 - staff | dhc | Amendment to the ’Delhi District Courts Establishment (Appointment and Conditions of Service) Rules, 2012’ in 
@@ -31,7 +31,7 @@
 - staff | dhc | District Wise Pendency And Disposal Of 5 Year And Above Cases Under Pocso Act
 - staff | dhc | Result of Stage-II Main (Descriptive) Examination of Junior Judicial Assistant /Restorer (Open) Examination – 
 - staff | dhc | Applications are invited from retired officers/Officials(up to admn. Officer/Court Master) for contract positi
-- staff | dhc | Circular regarding Creche Facility of Delhi High Court in Winter Vacation from 26.12.2026 to 31.12.2026
+- over | dhc | Circular regarding Creche Facility of Delhi High Court in Winter Vacation from 26.12.2026 to 31.12.2026
 - staff | dhc | Institution, Disposal and Pendency of Cases During the Month of November, 2026
 - roster | dc-central | Duty Roster of Judicial Magistrate First Class for the month of January-2027, Central District, Tis Hazari Cou
 - roster | dc-central | Weekend Traffic Courts Roster of Judicial Magistrate First Class for the month of January-2027, Central Distri
@@ -55,6 +55,7 @@
 - roster | dc-west | Duty Roster of Judicial Magistrate First Class for the month of December-2026, West District, Tis Hazari Court
 - roster | dc-west | Weekend Traffic Courts Roster for the month of December, West District, Tis Hazari Courts, Delhi
 - staff | dc-west | Circular regarding compliance of direction dated 09.01.2017 of Hon’ble High Court of Delhi as contained in Crl
+- over | dc-newdelhi | Order regd. hearing and dispose off the bail/urgent Criminal applications as well as urgent Civil matters & ap
 - staff | dc-newdelhi | Advertisement for filling of vacancies in the cadre of DJ level (Entry Level) of the West Bengal Judicial Serv
 - roster | dc-newdelhi | Weekend Traffic Court Roster for the month of January 2027 at PHC, NDD
 - roster | dc-newdelhi | Duty JMFC roster for the month of January, 2027 at PHC, NDD
@@ -71,16 +72,17 @@
 - roster | dc-newdelhi | Modification of Duty JMFC Roster for the month of December i.e. 18.12.2026
 - other | dc-newdelhi | Order regd. authorization to work as Judicial Magistrate during the Parliament Winter Session from 21.12.2026 
 - staff | dc-newdelhi | Notice regd. engagement of one Law Researcher for a period of one year for the Court of District Judge (Commer
+- over | dc-newdelhi | Order regd. look after the urgent work under the Delhi Rent Control Act, 1958 during ensuing Winter Vacation, 
 - other | dc-newdelhi | Order regd. Link Judicial Officers to look after the urgent matters in the Courts of ASJs (POCSO) at PHC, NDD
 - other | dc-newdelhi | Order regd. Link Judicial Officers to look after the urgent matters of the courts of Addl. Sessions Judges at 
 - dull | dc-north | Letter dated 20.11.2026 received from the Director, DWCD, Government of NCT of Delhi
 - staff | dc-north | Circular regarding Pool Car Facility
-- roster | dc-north | Order regarding Duty Roster of DHJS to hear & dispose of all Urgent Civil /Criminal / Spl. Act Matters/ Bail A
-- roster | dc-north | Order regarding Duty Roster of Officials for North District detention during Winter Vacation–2026
+- over | dc-north | Order regarding Duty Roster of DHJS to hear & dispose of all Urgent Civil /Criminal / Spl. Act Matters/ Bail A
+- over | dc-north | Order regarding Duty Roster of Officials for North District detention during Winter Vacation–2026
 - person | dc-north | Order Regarding Updating the status of Proclaimed Offenders as “Absconding” in CIS
 - other | dc-north | Intimation of Formation of DELHI FORMER JUDGES ASSOCIATION
-- roster | dc-north | Order regarding Duty Roster of DJS (Civil) to hear and dispose of urgent matters/applications under the Delhi 
-- roster | dc-north | Order regarding Duty Roster of DJHS to hear and dispose of Bail/Urgent Criminal Application pertaining to all 
+- over | dc-north | Order regarding Duty Roster of DJS (Civil) to hear and dispose of urgent matters/applications under the Delhi 
+- over | dc-north | Order regarding Duty Roster of DJHS to hear and dispose of Bail/Urgent Criminal Application pertaining to all 
 - staff | dc-north | Notification regarding publication of names of 25 members of BCD dated 12.10.2026 wrt Order passed By Hon’ble 
 - roster | dc-north | Modification in Link Roster of DJHS North District from 15.12.2026
 - staff | dc-north | Circular regarding Timing for sending Dak to R&I Branch Rohini Courts, Delhi
@@ -90,12 +92,12 @@
 - roster | dc-northwest | Duty Roster of Evening Courts in North West District for the Month of January-2027
 - dull | dc-northwest | Letter dated 20.11.2026 received from the Director, DWCD, Government of NCT of Delhi
 - staff | dc-northwest | Declaration Result of Law Researcher for the Courts of District Judge, Commercial Courts
-- roster | dc-northwest | Order Regarding Duty of JMFC during the Winter Vacation-2026 w.e.f. 26.12.2026 to 31.12.2026
+- over | dc-northwest | Order Regarding Duty of JMFC during the Winter Vacation-2026 w.e.f. 26.12.2026 to 31.12.2026
 - roster | dc-northwest | Order Regarding Weekend Traffic Court Duty Roster for the Month of January 2027
 - roster | dc-northwest | Bail Roster/ Link Bail Roster w.e.f- 02.01.2027
 - person | dc-northwest | Order Regarding Updating the status of Proclaimed Offenders as “Absconding” in CIS
-- roster | dc-northwest | Order regarding Duty Roster of DHJS to hear & dispose of all Urgent Civil /Criminal / Spl. Act Matters/ Bail A
-- roster | dc-northwest | Order regarding Duty Roster of DJS(Civil) to hear and dispose of urgent matters/applications under the Delhi R
+- over | dc-northwest | Order regarding Duty Roster of DHJS to hear & dispose of all Urgent Civil /Criminal / Spl. Act Matters/ Bail A
+- over | dc-northwest | Order regarding Duty Roster of DJS(Civil) to hear and dispose of urgent matters/applications under the Delhi R
 - other | dc-northwest | Intimation of Formation of DELHI FORMER JUDGES ASSOCIATION
 - staff | dc-northwest | Order regarding Nomination of Nodal Officer to coordinate with local police, service of notices, execution of 
 - staff | dc-northwest | Notification regarding publication of names of 25 members of BCD dated 12.10.2026 wrt Order passed By Hon’ble 
@@ -109,8 +111,8 @@
 - staff | dc-northwest | Interview schedule for the post of Law Researcher in District Judge Commercial Courts
 - staff | dc-northwest | Interaction with candidates for appointment of Court Auctioneers
 - staff | dc-northwest | Invitation of Option Form for online Law Database/Law software /E-Journals and Hardbound Sets of All India Rep
-- roster | dc-southwest | Duty Roster of DHJS Officers to look after urgent Criminal and Civil Matters during Winter Vacation 2026
-- roster | dc-southwest | Duty Roster of DJS Officers to look after Urgent DRC Act Cases during Winter Vacation 2026
+- over | dc-southwest | Duty Roster of DHJS Officers to look after urgent Criminal and Civil Matters during Winter Vacation 2026
+- over | dc-southwest | Duty Roster of DJS Officers to look after Urgent DRC Act Cases during Winter Vacation 2026
 - staff | dc-southwest | Order regarding Ld. ACJM to be the Leave Forwarding Authority of Ld. JMFCs at Dwarka District Courts
 - roster | dc-southwest | Duty Roster (Regular & Traffic) for the Month of January 2027
 - roster | dc-southwest | Evening Court Roster for the Month of January 2027
@@ -131,7 +133,7 @@
 - roster | dc-southwest | Modification of Evening Court Roster for the Month of December 2026
 - other | dc-south | Designation of Special Court in Delhi under section 35 of the Lokpal and Lokayuktas Act, 2013
 - dull | dc-south | Letter dated 20.11.2026 received from the Director, DWCD, Government of NCT of Delhi
-- staff | dc-south | Detention Order of DHJS Officers of South District during Winter Vacations, 2026
+- over | dc-south | Detention Order of DHJS Officers of South District during Winter Vacations, 2026
 - staff | dc-south | Advertisement regarding Selection process for recruitment to the cadre of District Judge (Entry Level) of the 
 - roster | dc-south | Order regarding Evening court roster for January 2027
 - staff | dc-south | Circulation of updated tentative seniority lists of different cadres – inviting objections thereof
@@ -148,8 +150,8 @@
 - over | dc-south | Advisory regarding downtime of CIS, Rouse Avenue and Centralized Website of Delhi District Courts on 29.11.202
 - roster | dc-southeast | Duty JMFC Roster for January, 2027
 - roster | dc-southeast | Order regarding Roster of Judicial Officers for presiding over Weekend Traffic Courts in South-East District f
-- staff | dc-southeast | Detention Order of DHJS Officers of South-East District during Winter Vacations, 2026
-- staff | dc-southeast | Detention Order of Judicial Officers of South-East District to dispose off the urgent matters under Delhi Rent
+- over | dc-southeast | Detention Order of DHJS Officers of South-East District during Winter Vacations, 2026
+- over | dc-southeast | Detention Order of Judicial Officers of South-East District to dispose off the urgent matters under Delhi Rent
 - staff | dc-southeast | Advertisement regarding Selection process for recruitment to the cadre of District Judge (Entry Level) of the 
 - staff | dc-southeast | Order regarding reconstitution of Out-sourced Manpower Recruitment and Management Committee for the District C
 - other | dc-southeast | Order regarding issuance of Certificate of Legal Practice / Work Experience required for applying for Judicial
@@ -193,11 +195,13 @@
 - staff | dc-east | Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December 2026
 - roster | dc-east | Partial modified duty roster for the month of December 2026
 - other | dc-east | Duty Roaster for functioning of Children Room of Family Court Complex, KKD Delhi in the month of January 2027
+- over | dc-east | Provision of linkage of Video Conferencing in forthcoming Winter Vacation 2026
 - other | dc-east | Grant of powers of CJM to JMFCs on duty during the period 26-12-2026 to 31-12-2026
 - roster | dc-east | Evening Roster for the month of January 2026
 - roster | dc-east | Duty Roster for the month of January 2027
 - roster | dc-east | Weekend Traffic Court Roster for the monthof January 2027
 - roster | dc-east | Link Roster for Link Judicial Magistrate of East District, KKD Courts wef 20 December 2026
+- over | dc-east | Order to hear and dispose off urgent Civil Matters pertaining to East District, KKD Courts, Delhi during Winte
 - other | dc-east | Order to dispose of bail-urgent applications pertaining to the Police Stations and Investigating Agencies of t
 - staff | dc-east | Order to hear and dispose off the urgent matter under the Delhi Rent Control Act, 1958 on the dates mentioned 
 - staff | dc-northeast | Annexure-A- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
@@ -213,10 +217,14 @@
 - staff | dc-northeast | Annexure-K- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
 - staff | dc-northeast | Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December 2026
 - other | dc-northeast | Duty Roaster for functioning of Children Room of Family Court Complex, KKD Delhi in the month of January 2027
+- over | dc-northeast | Modification of order of Winter Vacation, 2026
 - staff | dc-northeast | Forwarding of Advertisement regarding filing up of 11 (eleven) vacancies in the cadre of DJ(Entry Level) of th
 - other | dc-northeast | Grant of powers of Chief Judicial Magistrate to JUdicial Magistrate First Class on duty during the period from
+- over | dc-northeast | Provision of Linkage of Video Conferencing in forthcoming Winter Vacation – 2026
 - roster | dc-northeast | Modified Duty Roster for the monthof January- 2027
+- over | dc-northeast | Order to hear and dispose of bail-urgent criminal matters and urgent Civil matters during winter vacation wef 
 - other | dc-northeast | Order in respect of Nodal Officer and Link Officer with immediate effect
+- over | dc-northeast | Order to hear and dispose of urgent matters pertaining to Civil Courts (Courts of DJS) as well as Delhi Rent C
 - staff | dc-northeast | Annexure-A- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - staff | dc-northeast | Annexure-B- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - staff | dc-northeast | Annexure-C- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
