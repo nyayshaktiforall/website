@@ -1,11 +1,11 @@
 # Official links, 2027-01-01
 
-285 links. 215 opened today.
+285 links. 220 opened today.
 
 ## Page not found (0)
 
 
-## Could not be checked from here, open these by hand (31)
+## Could not be checked from here, open these by hand (27)
 - https://physical-hearing.sci.gov.in/
 - https://bombayhighcourt.gov.in/
 - https://www.calcuttahighcourt.gov.in/
@@ -13,8 +13,6 @@
 - https://highcourt.cg.gov.in/
 - https://ghconline.gov.in/
 - https://highcourt.hp.gov.in/
-- https://jharkhandhighcourt.nic.in/vc_link
-- https://jharkhandhighcourt.nic.in/
 - https://karnatakajudiciary.kar.nic.in/
 - https://highcourt.kerala.gov.in/
 - https://mphc.gov.in/vc/adv-guest
@@ -28,9 +26,7 @@
 - https://efiling.ecourts.gov.in/
 - https://delhipolice.gov.in/RTImanualFiles/71346_Manual%201.pdf
 - https://delhipolice.gov.in/
-- https://sclsc.gov.in/forms
 - https://cybercrime.gov.in
-- https://sclsc.gov.in/
 - https://www.patnahighcourt.gov.in/bslsa
 - https://www.slsa.tripura.gov.in
 - https://www.ndl.gov.in/lw_document/supreme_court_india/supreme_court/32283

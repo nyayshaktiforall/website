@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T04:32:35.521Z",
+ "at": "2027-01-01T12:13:41.429Z",
  "read": {
   "sc": "2027-01-01",
   "dhc": "2027-01-01",
@@ -200,6 +200,15 @@
    "seen": "2026-12-30T17:23:46.901Z"
   },
   {
+   "id": "bcd-yu0kri",
+   "src": "bcd",
+   "kind": "circular",
+   "title": "Discontinuance of impermissible promotional and publicity content on social media and other media platforms",
+   "date": "2026-12-08",
+   "url": "https://www.delhibarcouncil.com/assets/news_pdf/CIRCULAR_08_12_2026.jpeg",
+   "seen": "2027-01-01T12:13:41.429Z"
+  },
+  {
    "id": "dc-1fa5rmm",
    "src": "dc",
    "d": [
@@ -209,18 +218,6 @@
    "title": "Judgment dated 17-11-2026 passed by the Hon’ble Delhi High Court in CRL.M.C No. 8457/2026 & CRL. M.A. 35421/2026, CRL.M.A. 35422/2026 titled Karan Kapoor Vs State",
    "date": "2026-11-28",
    "url": "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/11/2026112857.pdf",
-   "seen": "2026-12-30T17:23:46.901Z"
-  },
-  {
-   "id": "dc-c4p1i7",
-   "src": "dc",
-   "d": [
-    "southeast"
-   ],
-   "kind": "circular",
-   "title": "Circular regarding Dedicated Execution Day in Civil Courts of South District, Saket Courts",
-   "date": "2026-11-23",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/11/2026112337.pdf",
    "seen": "2026-12-30T17:23:46.901Z"
   },
   {
