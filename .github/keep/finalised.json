@@ -35,5 +35,6 @@
   {"say": "New Year in the opening: diyas and fireworks from 31 December to 3 January, without sound", "where": ["fest.js"], "must": ["नव वर्ष 2027 की शुभकामनाएँ", "Happy New Year 2027"], "never": "new Audio|<audio"},
   {"say": "No change without the approval of Adv. Anuj Kumar Dhaka", "where": [".github/keep/keep.js"], "must": "lock\\.js'\\)\\.yes\\(\\)"},
   {"say": "A change without his yes is put back by itself", "where": [".github/workflows/keep.yml"], "must": ["lock\\.js --putback", "contents: write"]},
-  {"say": "The rule is written for every Claude chat that works on the website", "where": [".claude/CLAUDE.md"], "must": "His approval is mandatory"}
+  {"say": "The rule is written for every Claude chat that works on the website", "where": [".claude/CLAUDE.md"], "must": "His approval is mandatory"},
+  {"say": "The daily update does only three things by itself: Hindi titles, closed notices off, BCI notices after his tap", "where": [".github/keep/lock.js"], "must": ["BCI notice without his tap", "Not a plain Hindi title", "Not an official BCI notice"]}
 ]

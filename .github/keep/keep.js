@@ -34,6 +34,9 @@ for(const r of rules){for(const f of pick(r.where)){let t;try{t=read(f)}catch(e)
 for(const f of pages)if(!f.startsWith('hi/')&&!pages.includes('hi/'+f))bad.push('No Hindi page for '+f);
 /* 6. no version without his yes: lock.js, approvals.json. His approval is mandatory for every change. This is not negotiable */
 if(!require('./lock.js').yes())bad.push('No approval. Show this change to Adv. Anuj Kumar Dhaka, wait for his yes, then write it down with lock.js');
+/* 7. a notice that was taken off comes back only with his yes (BCI notices: with his tap, see lock.js) */
+{const L=require('./lock.js'),a=L.added(old),b=L.added();for(const id of (a&&a.hold)||[])if(!/^bci-/.test(id)&&!((b&&b.hold)||[]).includes(id)&&!okFile('hold:'+id))bad.push('A notice that was taken off would come back: '+id);
+  if(!L.yes())bad.push(...L.daily(b))}
 if(process.argv.includes('--approve')){if(bad.length)console.log('Not approved yet. Settle these first:');else{fs.writeFileSync(K+'/approved.txt',git('rev-parse','HEAD').trim()+'\n');console.log('This version is now the one to protect.')}}
 console.log(bad.length?'STOP. '+bad.length+' thing(s) to settle:\n- '+[...new Set(bad)].join('\n- '):'Everything finalised is still here. '+pages.length+' pages and '+rules.length+' decisions checked.');
 if(look.length)console.log('\nPlease look at these:\n- '+[...new Set(look)].join('\n- '));process.exit(bad.length?1:0);
