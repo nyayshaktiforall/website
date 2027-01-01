@@ -15,7 +15,7 @@
 - dc-shahdara: 0
 - dslsa: 2
 - nalsa: 0
-- bcd: 1
+- bcd: 0
 
 ## New this time (0)
 
