@@ -1,4 +1,4 @@
-# Notices read on 2027-01-01
+# Notices read on 2027-01-02
 
 - sc: 6
 - dhc: 5
@@ -9,7 +9,7 @@
 - dc-northwest: 8
 - dc-southwest: 0
 - dc-south: 2
-- dc-southeast: 0
+- dc-southeast: 1
 - dc-east: 0
 - dc-northeast: 0
 - dc-shahdara: 0
@@ -18,9 +18,9 @@
 - bcd: 1
 
 ## New this time (1)
-- 2026-12-08 bcd circular: [Discontinuance of impermissible promotional and publicity content on social media and other media platforms](https://www.delhibarcouncil.com/assets/news_pdf/CIRCULAR_08_12_2026.jpeg) `bcd-yu0kri`
+- 2026-11-23 dc circular: [Circular regarding Dedicated Execution Day in Civil Courts of South District, Saket Courts](https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/11/2026112337.pdf) `dc-c4p1i7`
 
-## Left out (240)
+## Left out (277)
 - staff | sc | Notice dated 19.11.2026 regarding destruction of records
 - over | sc | Downtime of Network and Internet Services during 08.11.2026 to 12.11.2026
 - staff | dhc | Amendment to the ’Delhi District Courts Establishment (Appointment and Conditions of Service) Rules, 2012’ in 
@@ -148,6 +148,22 @@
 - roster | dc-south | Duty JMFC Roster for December, 2026
 - staff | dc-south | Circular for Invitation of Option Form for online Law Database and Hardbound Sets of All India Reporter and De
 - staff | dc-south | Circular regarding stepping-up of pay for eligible senior officials at par with their junior reserved category
+- roster | dc-southeast | Duty JMFC Roster for January, 2027
+- roster | dc-southeast | Order regarding Roster of Judicial Officers for presiding over Weekend Traffic Courts in South-East District f
+- over | dc-southeast | Detention Order of DHJS Officers of South-East District during Winter Vacations, 2026
+- over | dc-southeast | Detention Order of Judicial Officers of South-East District to dispose off the urgent matters under Delhi Rent
+- staff | dc-southeast | Advertisement regarding Selection process for recruitment to the cadre of District Judge (Entry Level) of the 
+- staff | dc-southeast | Order regarding reconstitution of Out-sourced Manpower Recruitment and Management Committee for the District C
+- other | dc-southeast | Order regarding issuance of Certificate of Legal Practice / Work Experience required for applying for Judicial
+- roster | dc-southeast | Evening court roster for December 2026
+- roster | dc-southeast | Duty JMFC Roster for December, 2026
+- staff | dc-southeast | Circular for Invitation of Option Form for online Law Database and Hardbound Sets of All India Reporter and De
+- other | dc-southeast | Regarding Final opportunity to clear outstanding Licence Fee and Maintenance Charges in respect of Chamber/Slo
+- staff | dc-southeast | Order regarding re-constitution of Committees in South-East District
+- roster | dc-southeast | Order regarding Bail Roster of Judicial Officers of South-East District w.e.f. 26.11.2026
+- staff | dc-southeast | Order regarding constitution of Core Committee of Building Maintenance Committee Saket Courts Complex
+- person | dc-southeast | Order regarding constitution of Suspension Review Committee of South District
+- staff | dc-southeast | Declaration of result for engagement of 01 Law Researchers on purely short-term contractual basis for a period
 - other | dc-east | परिपत्र विविध हिन्दी प्रतियोगिता 2026-27 का सफल आयोजन हेतु
 - staff | dc-east | Annexure-A- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - staff | dc-east | Annexure-B- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
@@ -227,6 +243,26 @@
 - staff | dc-northeast | Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - roster | dc-northeast | Duty Roster for the month of January 2027
 - roster | dc-northeast | Evening Court Roster for the month of January-2027
+- staff | dc-shahdara | Annexure-O- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-N- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-M- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-L- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-K- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-J- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-I- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-H- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-G- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-F- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-E- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-D- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-C- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-B- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-A- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
+- staff | dc-shahdara | Annexure-K- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
+- staff | dc-shahdara | Annexure-J- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
+- staff | dc-shahdara | Annexure-I- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
+- staff | dc-shahdara | Annexure-H- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
 - over | dslsa | Notification regarding National Lok Adalat to be held on 12.12.2026
 - staff | dslsa | Corrigendum:- Correction in the Final Result of Empanelment of Advocates for South-West DLSA
 - staff | dslsa | Last and final opportunity for verification of documents for the post Clerk-cum-Research Assistant (On Short-T

@@ -1,22 +1,22 @@
 {
- "at": "2027-01-01T12:13:41.429Z",
+ "at": "2027-01-02T01:57:22.562Z",
  "read": {
-  "sc": "2027-01-01",
-  "dhc": "2027-01-01",
-  "dc-central": "2027-01-01",
-  "dc-west": "2027-01-01",
-  "dc-newdelhi": "2027-01-01",
-  "dc-north": "2027-01-01",
-  "dc-northwest": "2027-01-01",
-  "dc-southwest": "2027-01-01",
-  "dc-south": "2027-01-01",
-  "dc-southeast": "2027-01-01",
-  "dc-east": "2027-01-01",
-  "dc-northeast": "2027-01-01",
-  "dc-shahdara": "2027-01-01",
-  "dslsa": "2027-01-01",
-  "nalsa": "2027-01-01",
-  "bcd": "2027-01-01"
+  "sc": "2027-01-02",
+  "dhc": "2027-01-02",
+  "dc-central": "2027-01-02",
+  "dc-west": "2027-01-02",
+  "dc-newdelhi": "2027-01-02",
+  "dc-north": "2027-01-02",
+  "dc-northwest": "2027-01-02",
+  "dc-southwest": "2027-01-02",
+  "dc-south": "2027-01-02",
+  "dc-southeast": "2027-01-02",
+  "dc-east": "2027-01-02",
+  "dc-northeast": "2027-01-02",
+  "dc-shahdara": "2027-01-02",
+  "dslsa": "2027-01-02",
+  "nalsa": "2027-01-02",
+  "bcd": "2027-01-02"
  },
  "items": [
   {
@@ -219,6 +219,18 @@
    "date": "2026-11-28",
    "url": "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/11/2026112857.pdf",
    "seen": "2026-12-30T17:23:46.901Z"
+  },
+  {
+   "id": "dc-c4p1i7",
+   "src": "dc",
+   "d": [
+    "southeast"
+   ],
+   "kind": "circular",
+   "title": "Circular regarding Dedicated Execution Day in Civil Courts of South District, Saket Courts",
+   "date": "2026-11-23",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/11/2026112337.pdf",
+   "seen": "2027-01-02T01:57:22.562Z"
   },
   {
    "id": "dslsa-1buvpmx",
