@@ -38,5 +38,7 @@
   {"say": "The rule is written for every Claude chat that works on the website", "where": [".claude/CLAUDE.md"], "must": "His approval is mandatory"},
   {"say": "The daily update does only three things by itself: Hindi titles, closed notices off, BCI notices after his tap", "where": [".github/keep/lock.js"], "must": ["BCI notice without his tap", "Not a plain Hindi title", "Not an official BCI notice"]},
   {"say": "Court forms: the new Address Form rule from 9 December 2026 stands beside the old form, in Hindi and English", "where": ["drafts/index.html"], "must": ["New rule from 9 December 2026", "old form, 2023", "n-119\\.pdf"]},
-  {"say": "Court forms in Hindi: the new Address Form rule stands beside the old form", "where": ["hi/drafts/index.html"], "must": ["9 दिसंबर 2026 से नया नियम", "पुराना फ़ॉर्म, 2023", "n-119\\.pdf"]}
+  {"say": "Court forms in Hindi: the new Address Form rule stands beside the old form", "where": ["hi/drafts/index.html"], "must": ["9 दिसंबर 2026 से नया नियम", "पुराना फ़ॉर्म, 2023", "n-119\\.pdf"]},
+  {"say": "The team form opens only from its link, asks post and designation, takes no payment, and sends by WhatsApp or email. The card has the logo and tagline on its back", "where": ["team-form/index.html"], "must": ["noindex", "name=\"post\"", "name=\"desig\"", "No post needs any money", "data-msg", "class=\"card cbk\"", "Local Committee of the district"], "never": ["One year after you leave"]},
+  {"say": "The team form in Hindi, the same as in English", "where": ["hi/team-form/index.html"], "must": ["noindex", "name=\"post\"", "name=\"desig\"", "किसी पद के लिए पैसा नहीं लगता", "data-msg", "class=\"card cbk\"", "ज़िले की स्थानीय समिति"], "never": ["पद छोड़ने के एक साल"]}
 ]

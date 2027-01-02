@@ -207,6 +207,9 @@ function check(f){
       var amt=v.replace(/^₹\s*/,'').replace(/[०-९]/g,function(n){return n.charCodeAt(0)-2406});
       if(!/^(?:\d+|\d{1,3}(?:,\d{3})+|\d{1,2}(?:,\d{2})+,\d{3})(?:\.\d{1,2})?$/.test(amt)||!(Number(amt.replace(/,/g,''))>0))m=T('Enter an amount above zero, in rupees and paise.','शून्य से अधिक राशि रुपये और पैसे में लिखें।');
    }else if(f.dataset.k==='receipt'&&x.name==='date'&&(v>indiaDate()||v.length!==10))m=T('Enter the date you paid, today or earlier.','भुगतान की तारीख़ आज या इससे पहले की होनी चाहिए।');
+   else if(f.dataset.msg!=null&&x.name==='dob'&&!(v.slice(0,4)>'1900'&&(+indiaDate().slice(0,4)-18)+indiaDate().slice(4)>=v))m=T('You must be 18 or above.','उम्र 18 वर्ष या अधिक होनी चाहिए।');
+   else if(f.dataset.msg!=null&&x.name==='postal'&&!/^[1-9]\d{5}$/.test(v.replace(/\s/g,'')))m=T('Write the 6-digit PIN code.','6 अंकों का पिन कोड लिखें।');
+   else if(x.name==='ephone'&&v.replace(/\D/g,'').slice(-10)===f.elements.phone.value.replace(/\D/g,'').slice(-10))m=T('Give a different number from your own.','अपने नंबर से अलग नंबर दें।');
    err(x,m); if(m&&!first)first=x;
  });
  if(first)(first.tagName==='FIELDSET'?$('input',first):first).focus();
@@ -221,7 +224,7 @@ function clearRequest(f){
 function review(f,failed){
  var box=f.nextElementSibling,msg=values(f),long=msg.length>1700,K=f.dataset.k;
  box.innerHTML='<h3>'+(failed?T('We could not send this from the page','यह पेज से नहीं भेजा जा सका'):T('Your message is ready','आपका संदेश तैयार है'))+'</h3><p><strong>'+T('Nothing has been sent yet.','अभी कुछ भेजा नहीं गया है।')+'</strong> '+(long?T('Your text is long. Press copy, open your email, paste it there and press send.','आपका लेख लंबा है। कॉपी दबाएँ, ईमेल खोलें, वहाँ चिपकाएँ और भेजें।'):T('Choose WhatsApp or email. It opens with your answers filled in, and reaches us when you press send there.','व्हाट्सऐप या ईमेल चुनें। संदेश आपके जवाबों के साथ खुलेगा और वहाँ भेजें दबाने पर हम तक पहुँचेगा।'))+'</p>'+
- '<div class="btns">'+(long?'<button type="button" class="b help" data-copytext>'+T('Copy the message','संदेश कॉपी करें')+'</button>':'<a class="b help" href="https://wa.me/'+WAN+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener noreferrer">'+T('Send by WhatsApp','व्हाट्सऐप से भेजें')+'</a>')+
+ (f.dataset.note?'<p><strong>'+E(f.dataset.note)+'</strong></p>':'')+'<div class="btns">'+(long?'<button type="button" class="b help" data-copytext>'+T('Copy the message','संदेश कॉपी करें')+'</button>':'<a class="b help" href="https://wa.me/'+WAN+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener noreferrer">'+T('Send by WhatsApp','व्हाट्सऐप से भेजें')+'</a>')+
  '<a class="b line" href="mailto:'+MAIL+'?subject='+encodeURIComponent(f.dataset.t)+(long?'':'&body='+encodeURIComponent(msg))+'">'+T('Send by email','ईमेल से भेजें')+'</a></div>'+
  '<label class="review-text">'+T('Your message','आपका संदेश')+'<textarea rows="8" readonly></textarea></label>'+
  '<div class="btns">'+(long?'':'<button type="button" class="b line" data-copytext>'+T('Copy the message','संदेश कॉपी करें')+'</button>')+'<button class="lk" type="button" data-again>'+T('Edit answers','जवाब बदलें')+'</button></div><p class="small" role="status"></p>'+
@@ -258,7 +261,7 @@ function copyMessage(box){
 }
 d.addEventListener('submit',function(e){
  var f=e.target.closest('.fm');if(!f)return;e.preventDefault();
- if(check(f)){if(API)send(f);else review(f)}
+ if(check(f)){if(API&&f.dataset.msg==null)send(f);else review(f)}
 });
 d.addEventListener('change',function(e){
  var x=e.target;if(x.name==='contact'&&x.form)replyFields(x.form);

@@ -52,7 +52,7 @@ const K={
 '/contact/':'contact phone number address email whatsapp sampark|संपर्क फ़ोन नंबर पता ईमेल',
 '/gallery/':'photo photos pictures gallery|फ़ोटो तस्वीरें',
 '/privacy/':'privacy data|गोपनीयता'};
-const SKIP=new Set(['article','free-legal-services','legal-help','transparency']),ONE=/^(ask-|drafts$|gallery$|updates$|courts\/|police$|articles$|notices$|privacy$)/;
+const SKIP=new Set(['team-form','article','free-legal-services','legal-help','transparency']),ONE=/^(ask-|drafts$|gallery$|updates$|courts\/|police$|articles$|notices$|privacy$)/;
 const VOID=new Set('area base br col embed hr img input link meta source track wbr path circle rect use'.split(' '));
 const ent=s=>s.replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#0?39;|&rsquo;/g,'’').replace(/&#(\d+);/g,(m,n)=>String.fromCodePoint(+n)).replace(/&amp;/g,'&');
 const tidy=s=>ent(s).replace(/\s+/g,' ').replace(/ ([,.।?!])/g,'$1').trim();
