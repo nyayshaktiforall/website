@@ -36,5 +36,7 @@
   {"say": "No change without the approval of Adv. Anuj Kumar Dhaka", "where": [".github/keep/keep.js"], "must": "lock\\.js'\\)\\.yes\\(\\)"},
   {"say": "A change without his yes is put back by itself", "where": [".github/workflows/keep.yml"], "must": ["lock\\.js --putback", "contents: write"]},
   {"say": "The rule is written for every Claude chat that works on the website", "where": [".claude/CLAUDE.md"], "must": "His approval is mandatory"},
-  {"say": "The daily update does only three things by itself: Hindi titles, closed notices off, BCI notices after his tap", "where": [".github/keep/lock.js"], "must": ["BCI notice without his tap", "Not a plain Hindi title", "Not an official BCI notice"]}
+  {"say": "The daily update does only three things by itself: Hindi titles, closed notices off, BCI notices after his tap", "where": [".github/keep/lock.js"], "must": ["BCI notice without his tap", "Not a plain Hindi title", "Not an official BCI notice"]},
+  {"say": "Court forms: the new Address Form rule from 9 December 2026 stands beside the old form, in Hindi and English", "where": ["drafts/index.html"], "must": ["New rule from 9 December 2026", "old form, 2023", "n-119\\.pdf"]},
+  {"say": "Court forms in Hindi: the new Address Form rule stands beside the old form", "where": ["hi/drafts/index.html"], "must": ["9 दिसंबर 2026 से नया नियम", "पुराना फ़ॉर्म, 2023", "n-119\\.pdf"]}
 ]
