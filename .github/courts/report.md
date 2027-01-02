@@ -4,6 +4,6 @@
 
 Corrections shown: 13
 
-On leave: central 38, west 17, rouse 38, newdelhi 30, north 14, northwest 11, southwest 26, south 26, southeast 18, east 15, northeast 11, shahdara 13
+On leave: central 50, west 25, rouse 50, newdelhi 32, north 21, northwest 12, southwest 29, south 28, southeast 20, east 17, northeast 14, shahdara 20
 
-Rosters: central 3, west 3, rouse 3, newdelhi 8, north 5, northwest 7, southwest 7, south 7, southeast 6, east 8, northeast 8, shahdara 5
+Rosters: central 3, west 3, rouse 3, newdelhi 8, north 6, northwest 7, southwest 7, south 7, southeast 6, east 8, northeast 8, shahdara 7

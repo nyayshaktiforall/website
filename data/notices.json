@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T04:22:58.877Z",
+ "at": "2027-01-02T12:01:34.695Z",
  "read": {
   "sc": "2027-01-02",
   "dhc": "2027-01-02",
@@ -19,6 +19,49 @@
   "bcd": "2027-01-02"
  },
  "items": [
+  {
+   "id": "dc-3um5b1",
+   "src": "dc",
+   "d": [
+    "north",
+    "northwest"
+   ],
+   "kind": "circular",
+   "title": "Circular regarding to provide the information regarding the cases concerning or relating to HIV- Positive persons",
+   "date": "2027-01-02",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2027/01/2027010252.pdf",
+   "seen": "2027-01-02T12:01:34.695Z"
+  },
+  {
+   "id": "dc-5zop81",
+   "src": "dc",
+   "d": [
+    "north"
+   ],
+   "kind": "circular",
+   "title": "Core Competence Conference for Knowledge, skill and Perspective Development for JMFCs (N.I. ACT) / JMFC (N.I. ACT) Digital Court/Municipal magistrates on 23.01.2027",
+   "date": "2027-01-02",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2027/01/2027010229.pdf",
+   "seen": "2027-01-02T12:01:34.695Z"
+  },
+  {
+   "id": "sc-f1v8s7",
+   "src": "sc",
+   "kind": "circular",
+   "title": "Advance List of Chamber Matters likely to be listed in the week commencing from 04.01.2027 to 08.01.2027",
+   "date": "2027-01-02",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2027/01/2027010215.pdf",
+   "seen": "2027-01-02T12:01:34.695Z"
+  },
+  {
+   "id": "sc-f373g1",
+   "src": "sc",
+   "kind": "circular",
+   "title": "List of oral mentioning matters before Hon’ble Courts on 04.01.2027",
+   "date": "2027-01-02",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2027/01/2027010213.pdf",
+   "seen": "2027-01-02T12:01:34.695Z"
+  },
   {
    "id": "dc-weckdn",
    "src": "dc",
@@ -113,15 +156,6 @@
    "seen": "2026-12-30T17:23:46.901Z"
   },
   {
-   "id": "dhc-1vs3e2e",
-   "src": "dhc",
-   "kind": "circular",
-   "title": "DAW 2027 - Delhi Arbitration Weekend 4th edition from 25.02.2027 to 28.02.2027",
-   "date": "2026-12-19",
-   "url": "https://delhihighcourt.nic.in/files/2026-12/announcements/hc_banner.pdf",
-   "seen": "2026-12-30T17:23:46.901Z"
-  },
-  {
    "id": "dc-13v106n",
    "src": "dc",
    "d": [
@@ -143,24 +177,22 @@
    "seen": "2026-12-30T17:23:46.901Z"
   },
   {
-   "id": "dc-1az1pzy",
+   "id": "dc-1k10enk",
    "src": "dc",
    "d": [
-    "north",
     "northwest"
    ],
    "kind": "circular",
    "title": "Circular Regarding “Mediation for Nation 3.0”",
    "date": "2026-12-16",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2026/12/2026121667.pdf",
-   "seen": "2026-12-30T17:23:46.901Z"
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026121623.pdf",
+   "seen": "2027-01-02T12:01:34.695Z"
   },
   {
    "id": "dc-1y0wox1",
    "src": "dc",
    "d": [
     "west",
-    "north",
     "northwest"
    ],
    "kind": "judgment",
@@ -207,18 +239,6 @@
    "date": "2026-12-08",
    "url": "https://www.delhibarcouncil.com/assets/news_pdf/CIRCULAR_08_12_2026.jpeg",
    "seen": "2027-01-01T12:13:41.429Z"
-  },
-  {
-   "id": "dc-1fa5rmm",
-   "src": "dc",
-   "d": [
-    "northwest"
-   ],
-   "kind": "judgment",
-   "title": "Judgment dated 17-11-2026 passed by the Hon’ble Delhi High Court in CRL.M.C No. 8457/2026 & CRL. M.A. 35421/2026, CRL.M.A. 35422/2026 titled Karan Kapoor Vs State",
-   "date": "2026-11-28",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/11/2026112857.pdf",
-   "seen": "2026-12-30T17:23:46.901Z"
   },
   {
    "id": "dc-c4p1i7",
@@ -280,6 +300,24 @@
  ],
  "judgments": [
   {
+   "title": "Sunny Grover v. Union of India",
+   "no": "W.P.(C) No. 653/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=271882026&type=o&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Gaurav Bhalla v. Beacon Trusteeship Limited",
+   "no": "C.A. No. 12477/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=489532026&type=o&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
+   "title": "Nu World Industries (Pty) Ltd v. Veira Electronics Private Limited",
+   "no": "ARBIT.PETITON No. 80/2026",
+   "date": "2026-12-18",
+   "url": "https://www.sci.gov.in/view-pdf/?diary_no=590282026&type=o&order_date=2026-12-18&from=latest_judgements_order"
+  },
+  {
    "title": "National Highway Authority of India v. Sugandha Sawhney",
    "no": "C.A. No. 16207/2026",
    "date": "2026-12-18",
@@ -332,24 +370,6 @@
    "no": "Crl.A. No. 6219/2026",
    "date": "2026-12-18",
    "url": "https://www.sci.gov.in/view-pdf/?diary_no=174272025&type=j&order_date=2026-12-18&from=latest_judgements_order"
-  },
-  {
-   "title": "Madneshwar Rai v. State of Uttar Pradesh",
-   "no": "Crl.A. No. 6153/2026",
-   "date": "2026-12-17",
-   "url": "https://www.sci.gov.in/view-pdf/?diary_no=664812025&type=j&order_date=2026-12-17&from=latest_judgements_order"
-  },
-  {
-   "title": "Dashrath v. The State of Maharashtra",
-   "no": "Crl.A. No. 361/2021",
-   "date": "2026-12-17",
-   "url": "https://www.sci.gov.in/view-pdf/?diary_no=36082021&type=j&order_date=2026-12-17&from=latest_judgements_order"
-  },
-  {
-   "title": "Shyam Lal v. State of Madhya Pradesh(Now Chhattisgarh)",
-   "no": "Crl.A. No. 1416/2024",
-   "date": "2026-12-17",
-   "url": "https://www.sci.gov.in/view-pdf/?diary_no=22392017&type=j&order_date=2026-12-17&from=latest_judgements_order"
   }
  ]
 }

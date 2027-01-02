@@ -1,7 +1,7 @@
 # Notices read on 2027-01-02
 
-- sc: 6
-- dhc: 5
+- sc: 7
+- dhc: 4
 - dc-central: 0
 - dc-west: 1
 - dc-newdelhi: 0
@@ -17,13 +17,18 @@
 - nalsa: 0
 - bcd: 1
 
-## New this time (0)
+## New this time (5)
+- 2027-01-02 dc circular: [Circular regarding to provide the information regarding the cases concerning or relating to HIV- Positive persons](https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2027/01/2027010252.pdf) `dc-3um5b1`
+- 2027-01-02 dc circular: [Core Competence Conference for Knowledge, skill and Perspective Development for JMFCs (N.I. ACT) / JMFC (N.I. ACT) Digital Court/Municipal magistrates on 23.01.2027](https://cdnbbsr.s3waas.gov.in/s3ec0232b3ee0272954b956a7d1f86f76a/uploads/2027/01/2027010229.pdf) `dc-5zop81`
+- 2027-01-02 sc circular: [Advance List of Chamber Matters likely to be listed in the week commencing from 04.01.2027 to 08.01.2027](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2027/01/2027010215.pdf) `sc-f1v8s7`
+- 2027-01-02 sc circular: [List of oral mentioning matters before Hon’ble Courts on 04.01.2027](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2027/01/2027010213.pdf) `sc-f373g1`
+- 2026-12-16 dc circular: [Circular Regarding “Mediation for Nation 3.0”](https://cdnbbsr.s3waas.gov.in/s3ec0277ee3bc58ce560b86c2b59363281/uploads/2026/12/2026121623.pdf) `dc-1k10enk`
 
-
-## Left out (277)
+## Left out (279)
 - staff | sc | Notice dated 19.11.2026 regarding destruction of records
 - over | sc | Downtime of Network and Internet Services during 08.11.2026 to 12.11.2026
 - staff | dhc | Amendment to the ’Delhi District Courts Establishment (Appointment and Conditions of Service) Rules, 2012’ in 
+- staff | dhc | Admit Cards of Stage-III: English Typing Test of Junior Judicial Assistant/Restorer (Open) Examination – 2026
 - staff | dhc | Information for PwBD Candidates Shortlisted for Stage-III : English Typing Test of Junior Judicial Assistant/R
 - staff | dhc | Result of Stage-I: English Typing Test of Senior Personal Assistant (Open) Examination – 2026
 - staff | dhc | Circular Inviting applications for engagement of one retired official on contractual basis against the vacant 
@@ -55,6 +60,8 @@
 - roster | dc-west | Duty Roster of Judicial Magistrate First Class for the month of December-2026, West District, Tis Hazari Court
 - roster | dc-west | Weekend Traffic Courts Roster for the month of December, West District, Tis Hazari Courts, Delhi
 - staff | dc-west | Circular regarding compliance of direction dated 09.01.2017 of Hon’ble High Court of Delhi as contained in Crl
+- other | dc-newdelhi | Modification of Evening Court JMFC Roaster for the date of 02.01.2027at PHC, NDD
+- other | dc-newdelhi | Order regd. Occupancy of the court room during Duty JMFC at PHC, NDD
 - over | dc-newdelhi | Order regd. hearing and dispose off the bail/urgent Criminal applications as well as urgent Civil matters & ap
 - staff | dc-newdelhi | Advertisement for filling of vacancies in the cadre of DJ level (Entry Level) of the West Bengal Judicial Serv
 - roster | dc-newdelhi | Weekend Traffic Court Roster for the month of January 2027 at PHC, NDD
@@ -73,8 +80,11 @@
 - other | dc-newdelhi | Order regd. authorization to work as Judicial Magistrate during the Parliament Winter Session from 21.12.2026 
 - staff | dc-newdelhi | Notice regd. engagement of one Law Researcher for a period of one year for the Court of District Judge (Commer
 - over | dc-newdelhi | Order regd. look after the urgent work under the Delhi Rent Control Act, 1958 during ensuing Winter Vacation, 
-- other | dc-newdelhi | Order regd. Link Judicial Officers to look after the urgent matters in the Courts of ASJs (POCSO) at PHC, NDD
-- other | dc-newdelhi | Order regd. Link Judicial Officers to look after the urgent matters of the courts of Addl. Sessions Judges at 
+- roster | dc-north | Duty Roster Of North District for the Month of January 2027
+- roster | dc-north | Bail Roster/ Link Bail Roster w.e.f- 02.01.2027
+- other | dc-north | Capacity Building Workshop on A.I for the Judiciary Decode AI Initiative scheduled for 09.01.2027 at the Delhi
+- staff | dc-north | Circular Regarding Pool Car Facility
+- other | dc-north | Request for Master Trainer Programme for New Master Trainers Judicial Officers Master trainer for 20.01.2027 a
 - dull | dc-north | Letter dated 20.11.2026 received from the Director, DWCD, Government of NCT of Delhi
 - staff | dc-north | Circular regarding Pool Car Facility
 - over | dc-north | Order regarding Duty Roster of DHJS to hear & dispose of all Urgent Civil /Criminal / Spl. Act Matters/ Bail A
@@ -84,11 +94,6 @@
 - over | dc-north | Order regarding Duty Roster of DJS (Civil) to hear and dispose of urgent matters/applications under the Delhi 
 - over | dc-north | Order regarding Duty Roster of DJHS to hear and dispose of Bail/Urgent Criminal Application pertaining to all 
 - staff | dc-north | Notification regarding publication of names of 25 members of BCD dated 12.10.2026 wrt Order passed By Hon’ble 
-- roster | dc-north | Modification in Link Roster of DJHS North District from 15.12.2026
-- staff | dc-north | Circular regarding Timing for sending Dak to R&I Branch Rohini Courts, Delhi
-- other | dc-north | Order regarding monitoring of updation of data on the portal of DOJ
-- staff | dc-north | Declaration of result for engagement of 01 (one) position of Law Researcher for Commercial Court-01 at North D
-- staff | dc-north | Declaration of result for engagement of 04(Four) position of Law Researcher on purely short-term contractual b
 - roster | dc-northwest | Duty Roster of Evening Courts in North West District for the Month of January-2027
 - dull | dc-northwest | Letter dated 20.11.2026 received from the Director, DWCD, Government of NCT of Delhi
 - staff | dc-northwest | Declaration Result of Law Researcher for the Courts of District Judge, Commercial Courts
@@ -243,6 +248,9 @@
 - staff | dc-northeast | Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - roster | dc-northeast | Duty Roster for the month of January 2027
 - roster | dc-northeast | Evening Court Roster for the month of January-2027
+- roster | dc-shahdara | Evening Court duty roster for the month of January-2027
+- other | dc-shahdara | Weekend Traffic Courts of Shahdara District, Karkardooma Courts, during the month of January, 2026
+- staff | dc-shahdara | Corrigendum change of Court Room Number In Duty Roster for the month of January 2027
 - staff | dc-shahdara | Annexure-O- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - staff | dc-shahdara | Annexure-N- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - staff | dc-shahdara | Annexure-M- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
@@ -260,10 +268,8 @@
 - staff | dc-shahdara | Annexure-A- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - staff | dc-shahdara | Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in October 2026
 - staff | dc-shahdara | Annexure-K- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
-- staff | dc-shahdara | Annexure-J- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
-- staff | dc-shahdara | Annexure-I- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
-- staff | dc-shahdara | Annexure-H- Weeding out by Record Room (Criminal), North East District, KKD Courts, Delhi in November-December
 - over | dslsa | Notification regarding National Lok Adalat to be held on 12.12.2026
+- staff | dslsa | Public notice regarding provisionally shortlisted and rejected candidates for the post of LCCRA
 - staff | dslsa | Corrigendum:- Correction in the Final Result of Empanelment of Advocates for South-West DLSA
 - staff | dslsa | Last and final opportunity for verification of documents for the post Clerk-cum-Research Assistant (On Short-T
 - staff | dslsa | Extension of term of empanelment of 112 Legal Services Advocates on various panels of South-West, DLSA
