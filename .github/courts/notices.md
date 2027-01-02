@@ -17,8 +17,8 @@
 - nalsa: 0
 - bcd: 1
 
-## New this time (1)
-- 2026-11-23 dc circular: [Circular regarding Dedicated Execution Day in Civil Courts of South District, Saket Courts](https://cdnbbsr.s3waas.gov.in/s3ec0292a08bf918f44ccd961477be3002/uploads/2026/11/2026112337.pdf) `dc-c4p1i7`
+## New this time (0)
+
 
 ## Left out (277)
 - staff | sc | Notice dated 19.11.2026 regarding destruction of records
